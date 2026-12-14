@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-ai-convergence"
+version = "1.0.0"
+description = "Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "CC-BY-4.0" }
+authors = [
+    { name = "Samir Baladi", email = "gitdeeper@gmail.com" }
+]
+keywords = [
+    "large language models",
+    "quantum computing",
+    "industrial architecture",
+    "comparative framework",
+    "evidence classification",
+    "six-axis framework"
+]
+
+[project.urls]
+Homepage = "https://doi.org/10.5281/zenodo.25184826"
+Documentation = "https://doi.org/10.5281/zenodo.25184826"

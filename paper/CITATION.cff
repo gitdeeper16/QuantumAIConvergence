@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, please cite it as below."
+type: software
+title: "Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries"
+version: "1.0"
+doi: "10.5281/zenodo.25184826"
+date-released: "2026-12-14"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Baladi"
+    given-names: "Samir"
+    affiliation: "Ronin Institute / Rite of Renaissance"
+keywords:
+  - "large language models"
+  - "quantum computing"
+  - "industrial architecture"
+  - "comparative framework"
+  - "evidence classification"
+
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25184826
+    description: "Zenodo mirror (reserved)"
+  - type: doi
+    value: 10.6084/m9.figshare.35314810
+    description: "Figshare mirror (published)"

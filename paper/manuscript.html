@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Industrial Architecture of Two Emerging Technology Layers</title>
+<style>
+  @page {
+    size: A4;
+    margin: 2cm;
+    @bottom-center {
+      content: counter(page);
+      font-size: 9pt;
+      color: #666;
+    }
+  }
+  body {
+    font-family: "Times New Roman", "Liberation Serif", serif;
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #1a1a1a;
+  }
+  h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    page-break-after: avoid;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.3em;
+  }
+  h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin-top: 1.2em;
+    margin-bottom: 0.4em;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 1em;
+    margin-bottom: 0.3em;
+    page-break-after: avoid;
+  }
+  p {
+    margin: 0.6em 0;
+    text-align: justify;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+    font-size: 9pt;
+    page-break-inside: avoid;
+  }
+  th, td {
+    border: 1px solid #ccc;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1em auto;
+    page-break-inside: avoid;
+  }
+  code {
+    font-family: "Courier New", "Liberation Mono", monospace;
+    font-size: 9pt;
+    background-color: #f5f5f5;
+    padding: 2px 4px;
+    border-radius: 3px;
+  }
+  pre {
+    background-color: #f5f5f5;
+    padding: 1em;
+    border-radius: 3px;
+    overflow-x: auto;
+    font-size: 8.5pt;
+    page-break-inside: avoid;
+  }
+  blockquote {
+    border-left: 3px solid #ccc;
+    margin: 1em 0;
+    padding-left: 1em;
+    color: #555;
+    font-style: italic;
+  }
+  a {
+    color: #1F3A5F;
+    text-decoration: none;
+  }
+  ul, ol {
+    margin: 0.5em 0;
+    padding-left: 2em;
+  }
+  li {
+    margin: 0.3em 0;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 1.5em 0;
+  }
+</style>
+</head>
+<body>
+<h1 id="industrial-architecture-of-two-emerging-technology-layers-a-six-axis-comparative-framework-for-llm-and-quantum-computing-industries">Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries</h1>
+<p><strong>Version:</strong> v1.0 (Full Manuscript)
+<strong>Date:</strong> 14 December 2026
+<strong>Evidence cut-off:</strong> 14 December 2026
+<strong>DOI (reserved):</strong> 10.5281/zenodo.25184826
+<strong>DOI status:</strong> Reserved via Zenodo; registered at publication</p>
+<hr />
+<h2 id="abstract">Abstract</h2>
+<p>This paper develops and applies a six-axis comparative framework for analysing the industrial architecture of two emerging technology layers — large language models (LLMs) and quantum computing. The framework combines six descriptive axes (actors and market structure; value model and revenue sources; commercial maturity; principal constraints; marketing claims versus verifiable reality; actual customer) with a two-dimension evidentiary classification that separates source type (A: peer-reviewed publication; B: regulatory filing; C: company announcement; M: market or industry report) from verification status (D: independent verification; —: not independently verified). The framework is applied independently to each layer before any comparative claim is made.</p>
+<p>The LLM layer is characterised as commercially active, with documented professional use and partial production deployment, and with stable unit economics at scale remaining an open question. The quantum computing layer is characterised as pre-commercial in general-purpose fault-tolerant computing, with a nascent commercial market, documented production use in the specialised domain of quantum annealing, and experimental demonstrations of error correction below threshold that do not yet constitute a large-scale fault-tolerant system. The comparative synthesis identifies structural similarities in capital intensity, dependency concentration, and the gap between marketing claims and documented deployment, and structural differences in the nature of the primary constraints, the maturity of production use, and the role of specialised versus general-purpose capabilities. The study does not establish technological or commercial convergence between the two layers; identification of any such convergence is proposed as a research-agenda item rather than a finding.</p>
+<hr />
+<h2 id="1-introduction">1. Introduction</h2>
+<p>The rapid emergence of large language models (LLMs) and quantum computing has generated substantial academic and industrial interest. Yet the two fields are frequently discussed through frameworks that conflate technological promise with commercial maturity. Public discourse often treats both as components of an imminent "AI–quantum convergence" — a narrative that presupposes a level of integration and market readiness that current evidence does not support.</p>
+<p>This paper does not adopt that narrative. Instead, it proposes a structured, evidence-based framework for analysing each industrial layer independently before any comparative or integrative claim is made. The central methodological premise is that meaningful comparison requires that each layer first be described in terms of its own actors, value models, commercial maturity, bottlenecks, marketing claims, and actual customers — and that each description be constrained by explicit evidentiary standards.</p>
+<p><strong>Research gap.</strong> Existing literature provides frameworks for analysing platform industries (Gawer &amp; Cusumano, 2014; Jacobides, Cennamo &amp; Gawer, 2018) and technological transitions (Geels, 2002). It provides frameworks for understanding how value is captured from innovation (Teece, 1986) and how general-purpose technologies diffuse (Bresnahan &amp; Trajtenberg, 1995). What remains underdeveloped is a framework that (i) is designed explicitly for emerging technology layers whose commercial maturity is contested, (ii) integrates evidentiary classification into the analytical structure itself, and (iii) treats "how mature is this industry" as a question with multiple separable answers rather than a single score.</p>
+<p><strong>Research contribution.</strong> The paper makes three contributions. First, it proposes a six-axis descriptive framework applicable to any emerging technology layer and demonstrates its application to two layers — LLMs and quantum computing — chosen because their commercial maturities are frequently conflated in public discourse. Second, it develops an evidentiary classification scheme (A/B/C/M source type; D verification status) that separates source origin from verification independence and shows how this constrains what claims can be made in each section. Third, it demonstrates a discipline for negative claims — stating what was not found within a defined scope rather than what does not exist — argued to be necessary for responsible analysis of industries whose absence of documented evidence is often mistaken for evidence of absence.</p>
+<p>The framework is not a new theory of technological change. It is a disciplined descriptive instrument whose purpose is to make visible what is documented, what is inferred, what is hypothesised, and what remains an open research question.</p>
+<p><strong>Three governing constraints.</strong> (1) No convergence map is presented as a completed result before comparative synthesis is undertaken. (2) The term "quantum-ready" is not used to describe the current state of any industrial application; where it appears, it denotes an architectural hypothesis, not an established capability. (3) No final conclusions are drawn from the quantum computing layer until its industry file has been formally locked.</p>
+<p>The unit of analysis is the industrial layer, not the individual firm. The comparison intended is structural, not a comparison of technical performance.</p>
+<p>The paper is organised as follows. Section 2 presents the methodology. Section 3 analyses the LLM industry. Section 4 analyses the quantum computing industry. Section 5 undertakes comparative synthesis. Section 6 discusses the implications. Section 7 sets out a research agenda. Section 8 states the limitations. Section 9 concludes.</p>
+<p><img alt="Figure 1 — The six-axis framework" src="figures/fig01_six_axis_framework.png" /></p>
+<p><em>Figure 1. The six-axis framework applied independently to each industrial layer.</em></p>
+<hr />
+<h2 id="2-methodology">2. Methodology</h2>
+<h3 id="21-research-scope-and-evidence-cut-off">2.1 Research Scope and Evidence Cut-off</h3>
+<p>This study analyses two industrial layers — large language models and quantum computing — as of an evidence cut-off date of 14 December 2026. All sources cited were available on or before that date. Developments after that date are outside the scope of this paper and are not anticipated in its claims.</p>
+<h3 id="22-the-six-axis-framework-and-application-rules">2.2 The Six-Axis Framework and Application Rules</h3>
+<p>Each layer is described along six axes. For each axis, the framework specifies not only what is described but how classification decisions are made, so that the analysis is reproducible.</p>
+<p><strong>Axis 1 — Actors and market structure.</strong> Actor layers, value-capture points, dependency relationships. <em>Application rule:</em> actors are assigned to a layer by the function performed in the value chain, not by size or public profile. Dependency relationships are recorded only where there is a documented commercial or technical link.</p>
+<p><strong>Axis 2 — Value model and revenue sources.</strong> Revenue sources differentiated by customer type and actor position. <em>Application rule:</em> revenue sources are not aggregated across actor levels; category-M estimates are labelled and not combined with category-B disclosures.</p>
+<p><strong>Axis 3 — Commercial maturity.</strong> Assessed through four separable indicators: (i) paying customers across multiple segments; (ii) documented production deployments; (iii) revenue diversification; (iv) stable unit economics at scale. Each indicator is reported separately; no composite score is produced.</p>
+<p><strong>Axis 4 — Principal bottleneck.</strong> Documented constraints, not assumed ones. When multiple constraints coexist, the framework reports a set of interrelated constraints, each with its own evidentiary basis. A single "principal" bottleneck is identified only when sources reviewed independently converge on it.</p>
+<p><strong>Axis 5 — Marketing claims versus verifiable reality.</strong> Each marketing claim is paired with the specific operational reality documented against it. Where a claim is partly supported and partly not, this is stated.</p>
+<p><strong>Axis 6 — Actual customer.</strong> Customers are classified by the nature of their purchase, not by sector. A Production Customer has documented use embedded in ongoing operations; a Proof-of-Concept Customer has documented use in a bounded trial.</p>
+<h3 id="23-evidentiary-classification-source-type-and-verification-status-separated">2.3 Evidentiary Classification: Source Type and Verification Status Separated</h3>
+<p>The framework separates two logically distinct dimensions.</p>
+<p><strong>Source Type (origin of the source):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Source type</th>
+<th>What it can establish</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Peer-reviewed scientific publication</td>
+<td>A specific experimental or theoretical result, within the stated conditions of the publication</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Regulatory filing or formal corporate disclosure</td>
+<td>The existence of a reported revenue, contract, or disclosed activity</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Company announcement or vendor-reported case</td>
+<td>A claim made by the company; not independent verification</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Market, industry, or policy report</td>
+<td>An estimate or analysis; not experimental evidence of technical performance</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verification Status (independence of verification):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D</td>
+<td>Independent verification — a party independent of the claim-maker has directly verified the specific claim</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Not independently verified — no independent verification located within the scope of review</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rules that follow:</strong></p>
+<ul>
+<li>A category-M report cannot be cited as experimental evidence of technical performance.</li>
+<li>A category-C announcement cannot be cited as independent verification unless marked C + D, with the verifying party named.</li>
+<li>A category-B filing establishes that a revenue or contract was reported; it does not establish that the underlying claim is accurate.</li>
+<li>A category-A paper establishes a result within its stated conditions; independent replication is a separate status (D), not implied by A.</li>
+<li>Per-claim coding: a single source may support multiple claims of different types; coding is per claim, not per source.</li>
+</ul>
+<p><img alt="Figure 2 — Evidentiary classification" src="figures/fig02_evidence_classification.png" /></p>
+<p><em>Figure 2. Two-dimension evidentiary classification: source type (A/B/C/M) and verification status (D / —).</em></p>
+<h3 id="24-source-selection-search-and-record">2.4 Source Selection, Search, and Record</h3>
+<p><strong>Primary sources.</strong> For Section 3, the primary source is the closed LLM Industry analysis file. For Section 4, the primary source is the quantum computing industry analysis file (state of 14 December 2026, with corrections integrated).</p>
+<p><strong>Databases targeted and databases actually searched.</strong> Targeted databases for reference verification: Google Scholar, Semantic Scholar, publisher platforms, arXiv, and SEC EDGAR. A complete search log for general discovery is not preserved in the present version; this is documented in §8.8.</p>
+<p><strong>Acceptance criteria.</strong> A source is included only if it is publicly accessible, dated and attributed, and type-classifiable under §2.3.</p>
+<p><strong>Evidence cut-off.</strong> 14 December 2026.</p>
+<h3 id="25-claim-registry">2.5 Claim Registry</h3>
+<p>Each claim in Sections 3 and 4 is recorded internally with: claim text; category (Evidence / Hypothesis / Inference / Research Agenda); source; Source Type; Verification Status; location. An excerpt is reproduced in Appendix A.</p>
+<h3 id="26-evidence-hypothesis-inference-research-agenda">2.6 Evidence, Hypothesis, Inference, Research Agenda</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Linguistic marker</th>
+<th>Permitted location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evidence</td>
+<td>"Source X reports…"</td>
+<td>Sections 3, 4</td>
+</tr>
+<tr>
+<td>Hypothesis</td>
+<td>"We hypothesise…" / "It is proposed that…"</td>
+<td>Sections 3, 4, 7</td>
+</tr>
+<tr>
+<td>Inference</td>
+<td>"The comparison suggests…"</td>
+<td>Sections 5 and 6 only</td>
+</tr>
+<tr>
+<td>Research Agenda</td>
+<td>"Future work may investigate…"</td>
+<td>Section 7</td>
+</tr>
+</tbody>
+</table>
+<p>Statements from different categories are not combined within a single sentence.</p>
+<h3 id="27-negative-claims">2.7 Negative Claims</h3>
+<p>Negative claims are permissible only in a form bounded by the scope of the review: <em>"Within the scope of the sources reviewed for this study, and as of the evidence cut-off date, no documented instance of X was identified."</em></p>
+<h3 id="28-what-the-methodology-does-not-do">2.8 What the Methodology Does Not Do</h3>
+<p>The framework does not predict trajectories, rank industries, evaluate investment decisions, substitute for primary empirical research, or resolve technical debates within either field.</p>
+<hr />
+<h2 id="3-llm-industry-analysis">3. LLM Industry Analysis</h2>
+<h3 id="31-actors-and-market-structure">3.1 Actors and Market Structure</h3>
+<p>The LLM industrial layer comprises three distinguishable levels.</p>
+<p><strong>Level 1 — Foundation-model and hyperscaler providers.</strong> Actors that develop and operate large models and provide API-level access (OpenAI, Anthropic, Google, Meta, Mistral). The hyperscalers (Google, Microsoft via OpenAI, Amazon) additionally provide the compute and cloud infrastructure on which both their own and third-party models depend. <em>The concept of a "foundation model" as a distinct class of model is established in Bommasani et al. (2021); actor classification follows value-chain positions documented in company disclosures (C) and hyperscaler filings (B).</em></p>
+<p><strong>Level 2 — Orchestration and infrastructure providers.</strong> Actors that provide the tools and infrastructure through which models are integrated into applications: orchestration frameworks (LangChain, LlamaIndex), deployment infrastructure (Vercel), vector databases (Pinecone), and managed model-access services (AWS Bedrock). <em>Technical documentation (C); RAG literature (Lewis et al., 2020, A).</em></p>
+<p><strong>Level 3 — Application, vertical AI, and agent-wrapper providers.</strong> Actors building end-user products on top of Levels 1 and 2, operating in a more competitive environment with lower barriers to entry and thinner margins. <em>Company disclosures (C); sector analyses (M).</em></p>
+<p><strong>Value control and dependency — six dimensions for analysis.</strong> The study identifies six dimensions for analysing value control and dependency; each is attested by sources of the types indicated. These are analytical categories, not established "control points".</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Dimension</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Foundation-model switching</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Compute and cloud dependency</td>
+<td>B + M</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Proprietary customer data</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Orchestration and integration lock-in</td>
+<td>C + A (hypothesis)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Customer distribution</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Evaluation and reliability</td>
+<td>A + C</td>
+</tr>
+</tbody>
+</table>
+<p>The dimensions interact. The interaction between switching costs and orchestration capabilities may either reinforce or mitigate dependency, depending on the architecture and contractual conditions. The layer's competitive dynamics are more accurately described as the interaction of these six dimensions than as a single dominant layer.</p>
+<p><img alt="Figure 3 — LLM industry: three actor levels and six dimensions" src="figures/fig03_llm_three_levels.png" /></p>
+<p><em>Figure 3. LLM industry: three actor levels and six dimensions of value control and dependency.</em></p>
+<h3 id="32-value-model-and-revenue-sources">3.2 Value Model and Revenue Sources</h3>
+<table>
+<thead>
+<tr>
+<th>Actor level</th>
+<th>Revenue source</th>
+<th>Customer type</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Foundation-model / hyperscaler</td>
+<td>Token-based API access</td>
+<td>Developers, enterprises</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Foundation-model / hyperscaler</td>
+<td>Cloud infrastructure (compute)</td>
+<td>All layers</td>
+<td>B</td>
+</tr>
+<tr>
+<td>Foundation-model / hyperscaler</td>
+<td>Enterprise licensing / SaaS seats</td>
+<td>Enterprises</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Orchestration / infrastructure</td>
+<td>Usage-based infrastructure fees</td>
+<td>Application developers</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Application / vertical AI</td>
+<td>Enterprise SaaS subscriptions</td>
+<td>Enterprises</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Application / vertical AI</td>
+<td>Custom integration and fine-tuning services</td>
+<td>Enterprises</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>Application / vertical AI</td>
+<td>Consumer subscriptions</td>
+<td>Individuals</td>
+<td>C</td>
+</tr>
+</tbody>
+</table>
+<p>Revenue sources are not aggregated across actor levels. Category-M figures are labelled and not combined with category-B disclosures. The layer's overall economic significance is not reducible to the revenue of any single level.</p>
+<h3 id="33-commercial-maturity">3.3 Commercial Maturity</h3>
+<p>Three separate evidentiary questions are distinguished:</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Type of evidence required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1. Can the technology perform a professional task at all?</td>
+<td>Experimental studies under study conditions</td>
+</tr>
+<tr>
+<td>Q2. Is there documented professional or commercial use?</td>
+<td>Commercial disclosures, case studies, deployment reports</td>
+</tr>
+<tr>
+<td>Q3. Is there documented production deployment?</td>
+<td>Documentary evidence of deployment in ongoing operations</td>
+</tr>
+</tbody>
+</table>
+<p>An experimental study that measures task performance under study conditions answers Q1; it does not, by itself, answer Q3.</p>
+<p><strong>Indicator (i) — paying customers across multiple segments:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Actor level</th>
+<th>Documented commercial use</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Level 1</td>
+<td>Enterprise-tier product offerings (company pricing pages)</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Level 2</td>
+<td>AWS Bedrock general availability (28 September 2023)</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Level 2</td>
+<td>LangChain public repository and documentation (consulted 14 Dec 2026)</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Level 3</td>
+<td>Enterprise deployments reported in vendor case disclosures — individual cases</td>
+<td>C</td>
+</tr>
+</tbody>
+</table>
+<p><em>Bounded negative claim: Within the scope of the sources reviewed, no specific dated disclosure of Level-1 enterprise API customer counts was located at the granularity implied in earlier drafts.</em></p>
+<p><strong>Indicator (ii) — documented production deployments:</strong></p>
+<p><em>Experimental evidence of task performance (Q1) — not production deployment:</em></p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>What it establishes</th>
+<th>Source Type</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noy &amp; Zhang (2023), Science 381(6654), 187–192</td>
+<td>Experimental evidence of productivity effects of generative AI in writing tasks under study conditions</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>Peng, Kalliamvakou, Cihon &amp; Demirer (2023), arXiv:2302.06590</td>
+<td>Experimental evidence of GitHub Copilot effect on developer task completion under study conditions</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>Dell'Acqua et al. (2023), HBS WP 24-013</td>
+<td>Experimental evidence of GenAI effects in professional knowledge work under study conditions</td>
+<td>A</td>
+<td>D</td>
+</tr>
+</tbody>
+</table>
+<p><em>Documented production deployment evidence (Q3):</em></p>
+<table>
+<thead>
+<tr>
+<th>Category of use</th>
+<th>Q3 evidence</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Language-related tasks</td>
+<td>No production-scale disclosure located at required granularity</td>
+<td>Bounded negative</td>
+</tr>
+<tr>
+<td>Coding assistance</td>
+<td>GitHub Copilot — vendor-reported enterprise adoption disclosures</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Unstructured-data extraction</td>
+<td>Vendor case disclosures — individual cases</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Workflow-specific applications</td>
+<td>Vendor disclosures (C); Dell'Acqua et al. is Q1 evidence, not Q3</td>
+<td>C</td>
+</tr>
+</tbody>
+</table>
+<p>Autonomous agent deployments are documented at an early stage, with documented human oversight in most reported deployments. <em>Bounded negative claim: within the scope of the sources reviewed, no independent production-scale evidence of autonomous agent deployment was located.</em></p>
+<p><strong>Indicator (iii) — revenue diversification.</strong> Documented; revenue derives from multiple customer types. Source Type: B + C + M; not aggregated into a single figure.</p>
+<p><strong>Indicator (iv) — stable unit economics at scale.</strong> Open indicator. <em>Bounded negative claim: within the scope of the sources reviewed, no source establishes stable unit economics at scale across the layer.</em></p>
+<p><strong>Resulting profile.</strong> The layer is commercially active with documented professional use (Q1, Q2 supported) and partial documented production deployment (Q3, vendor-reported C, not independently verified). Stable unit economics at scale remains open. No composite maturity score is produced.</p>
+<h3 id="34-principal-bottleneck">3.4 Principal Bottleneck</h3>
+<p>The documented constraint is a set of interrelated operational and commercial barriers:</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Constraint</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Reliability and hallucination</td>
+<td>A + C (Ji et al., 2023; company evaluation disclosures)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Enterprise integration, privacy, and data constraints</td>
+<td>A + C (Brynjolfsson, Li &amp; Raymond, 2023; deployment reports)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Inference economics</td>
+<td>M + B (sector analyses; hyperscaler pricing)</td>
+</tr>
+</tbody>
+</table>
+<p>These constraints interact: an improvement in inference economics that does not address reliability leaves the deployment barrier in place; an improvement in reliability that increases per-query cost leaves the economics barrier in place. The framework reports the set, not a single "principal" bottleneck.</p>
+<p><img alt="Figure 4 — LLM industry: three interrelated constraints" src="figures/fig04_llm_constraints.png" /></p>
+<p><em>Figure 4. LLM industry: three interrelated constraints on enterprise deployment.</em></p>
+<h3 id="35-marketing-claims-versus-verifiable-reality">3.5 Marketing Claims Versus Verifiable Reality</h3>
+<p><strong>Attribution rule.</strong> Every claim must be either (i) a specific claim by a named party with a dated citation, or (ii) a discourse pattern observed in the materials reviewed, with the materials specified. The two forms are not interchangeable.</p>
+<p><strong>Status of three carried-over phrases.</strong> The phrases "Fully autonomous companies", "Total team replacement", and "Absolute reasoning capability" were reviewed against the materials within the scope of this study. <em>Finding: within the scope of the materials reviewed, no specific, dated claim by a named company using these exact formulations was located.</em> The phrases are therefore reclassified as discourse patterns.</p>
+<p><strong>Discourse patterns — treatment:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Classification</th>
+<th>Basis</th>
+<th>Evidentiary status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Fully autonomous companies"</td>
+<td>Broader than documented deployment</td>
+<td>Documented practice: copilot/force-multiplier applications with human review; autonomous agents early-stage with oversight</td>
+<td>Discourse pattern (M; general C). Not "Contradicted" — no specific attributable claim located</td>
+</tr>
+<tr>
+<td>"Total team replacement"</td>
+<td>Broader than documented deployment</td>
+<td>Documented practice augments rather than replaces existing functions</td>
+<td>Discourse pattern (M). Not "Contradicted"</td>
+</tr>
+<tr>
+<td>"Absolute reasoning capability"</td>
+<td>Not independently verified</td>
+<td>Hallucination literature (Ji et al., 2023, A) documents general limitations; does not contradict a specific claim absent one</td>
+<td>Discourse pattern (M). "Contradicted" withdrawn</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Classification rules for specific attributable claims:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Classification</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Not independently verified</td>
+<td>Specific claim identified; no independent verification located</td>
+</tr>
+<tr>
+<td>Broader than documented deployment</td>
+<td>Claim's scope exceeds documented evidence</td>
+</tr>
+<tr>
+<td>Contradicted by documented evidence</td>
+<td>Specific evidence directly contradicts the specific claim itself</td>
+</tr>
+</tbody>
+</table>
+<p>"Contradicted" is reserved for cases where evidence directly contradicts the specific claim. Evidence of general limitations does not by itself contradict a claim unless that claim specifically denies those limitations.</p>
+<h3 id="36-actual-customer">3.6 Actual Customer</h3>
+<table>
+<thead>
+<tr>
+<th>Customer type</th>
+<th>What they purchase</th>
+<th>Documented motivation</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mid-sized and large enterprises</td>
+<td>Enterprise SaaS, custom integration, fine-tuning</td>
+<td>Accelerating execution; reducing time-to-completion; automating defined workflow segments; converting unstructured knowledge into usable form</td>
+<td>A (Brynjolfsson, Li &amp; Raymond, 2023) + C</td>
+</tr>
+<tr>
+<td>Development teams</td>
+<td>API access, coding assistants, orchestration tools</td>
+<td>Accelerating code generation, review, integration</td>
+<td>A (Peng et al., 2023) + C</td>
+</tr>
+<tr>
+<td>Operations centres</td>
+<td>Workflow-specific applications</td>
+<td>Automating defined operational tasks with documented human oversight</td>
+<td>C + A (Dell'Acqua et al., 2023)</td>
+</tr>
+</tbody>
+</table>
+<p>The layer is not characterised by a single customer. Different customers purchase different value, through different channels, with different expectations of reliability and integration.</p>
+<hr />
+<h2 id="4-quantum-computing-industry-analysis">4. Quantum Computing Industry Analysis</h2>
+<h3 id="41-actors-and-market-structure">4.1 Actors and Market Structure</h3>
+<p>The quantum computing industrial layer comprises multiple hardware-modality classes and a vertical supply chain that differs in structure from the LLM layer.</p>
+<p><strong>Hardware modalities:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Modality</th>
+<th>Principal actors</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Superconducting</td>
+<td>IBM, Google, Rigetti, IQM</td>
+<td>Most industrially developed; requires dilution refrigeration</td>
+</tr>
+<tr>
+<td>Trapped ion</td>
+<td>IonQ, Quantinuum</td>
+<td>High fidelity, lower speed</td>
+</tr>
+<tr>
+<td>Photonic</td>
+<td>PsiQuantum, Xanadu</td>
+<td>Scalability proposed, not commercially demonstrated</td>
+</tr>
+<tr>
+<td>Neutral atom</td>
+<td>Pasqal, QuEra, Atom Computing, Infleqtion</td>
+<td>Emerging; higher architectural flexibility</td>
+</tr>
+<tr>
+<td>Quantum annealing</td>
+<td>D-Wave</td>
+<td>Not general-purpose quantum computing — specialised optimisation hardware</td>
+</tr>
+</tbody>
+</table>
+<p><em>Bounded claim: Within the scope of sources reviewed, no single modality has been demonstrated to be the basis of a general-purpose, fault-tolerant quantum computer at commercial scale.</em></p>
+<p><strong>Vertical stack:</strong></p>
+<p><strong>Level 1 — Materials and basic hardware.</strong> Dilution refrigeration (Bluefors; no market-share data supporting a "monopoly" characterisation within the scope of review); control electronics (Quantum Machines, Zurich Instruments); helium-3 supply for dilution-refrigeration platforms.</p>
+<p><em>Helium-3 dependency — scope. Within the scope of sources reviewed (CNAS, March 2026, Source Type M), dilution refrigeration serves multiple quantum computing platforms, including superconducting systems and some semiconducting-spin qubit platforms. It is not a dependency common to all quantum computing modalities: photonic and neutral-atom architectures do not generally rely on dilution refrigeration.</em> The He-3 dependency is therefore a partial dependency, not a general one.</p>
+<p><strong>Level 2 — Qubit construction and control.</strong> Qubit-building companies plus packaging and control-system integrators. Value drivers: qubit coherence, gate fidelity, control scalability.</p>
+<p><strong>Level 3 — Error correction.</strong> Riverlane, Google, IBM, Quantinuum, and academic research consortia. Error correction is an open, competitive research and industrial field — not a monopolised input or a settled market.</p>
+<p><strong>Level 4 — Cloud access.</strong> IBM Quantum, AWS Braket, Azure Quantum, Google Quantum AI. AWS Braket and Azure Quantum are access interfaces that aggregate services from multiple hardware providers; they do not own the hardware they provide access to. IBM Quantum and Google Quantum AI are both hardware developers and access providers.</p>
+<p><strong>Level 5 — Software and frameworks.</strong> Qiskit, Cirq, PennyLane, Q#, CUDA Quantum, Forest. Development tools, not standalone commercial products of demonstrated broad-market value.</p>
+<p><strong>Level 6 — Services and consulting.</strong> Accenture, BCG, McKinsey QuantumBlack, Deloitte, and specialised quantum-consulting practices. Serving enterprise clients at the exploratory and pilot stages.</p>
+<p><strong>Value control and dependency — six dimensions:</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Dimension</th>
+<th>Source Type</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hardware modality switching</td>
+<td>C + M</td>
+<td>Cost to a user of migrating from one modality to another is high but not systematically documented</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Dilution-refrigeration dependency</td>
+<td>M</td>
+<td>Partial — applies to superconducting and semiconducting-spin, not photonic and neutral-atom</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Control electronics dependency</td>
+<td>M</td>
+<td>Quantum Machines, Zurich Instruments; multi-supplier, no documented monopoly</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Error-correction capability</td>
+<td>A + M</td>
+<td>Open field; no documented single-point control</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Cloud-access aggregation</td>
+<td>C</td>
+<td>Access interfaces and hardware ownership are distinct</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Specialised talent</td>
+<td>M</td>
+<td>Documented global shortage — a human-capital dependency</td>
+</tr>
+</tbody>
+</table>
+<p>These dimensions interact. Error-correction capability (dimension 4) is the single most consequential uncertainty: its resolution would determine the commercial viability of every other layer.</p>
+<p><img alt="Figure 5 — Quantum computing: six-level stack and five modalities" src="figures/fig05_quantum_stack.png" /></p>
+<p><em>Figure 5. Quantum computing industry: six-level vertical stack and five hardware modalities.</em></p>
+<h3 id="42-value-model-and-revenue-sources">4.2 Value Model and Revenue Sources</h3>
+<p><strong>Market-level estimate:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Estimate</th>
+<th>Source Type</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>McKinsey &amp; Company, The Year of Quantum: From concept to reality in 2025 (2025)</td>
+<td>US$650–750 million in quantum-computing company revenue (2024); projection of &gt;US$1 billion for 2025</td>
+<td>M</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><em>Caveat. This is a market estimate, not an audited accounting; it includes assumptions regarding revenue from small private companies. The 2025 projection is not a realised revenue figure and cannot be cited as such within the scope of this review.</em></p>
+<p><strong>Disaggregation by customer type:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Revenue source</th>
+<th>Customer type</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Government and research contracts</td>
+<td>Government agencies, research institutes</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>Hardware sales to laboratories</td>
+<td>Universities, research institutions, national labs</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Cloud access fees</td>
+<td>Enterprise users in early-stage experimentation</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Software and consulting services</td>
+<td>Enterprise clients</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>Commercial production use (limited; see §4.3)</td>
+<td>Commercial customers with documented deployments</td>
+<td>B + C</td>
+</tr>
+</tbody>
+</table>
+<p><em>Critical caveat regarding disclosed revenue. Company disclosures (Source Type B) establish that a revenue or contract exists; they do not establish that the value derives from quantum advantage.</em></p>
+<p><em>Separation. The McKinsey estimate covers quantum computing companies. It does not include quantum communications, quantum sensing, or quantum cryptography.</em></p>
+<h3 id="43-commercial-maturity">4.3 Commercial Maturity</h3>
+<p><strong>Indicator (i) — paying customers across multiple segments.</strong> Documented across government, research, and (limited) enterprise segments.</p>
+<p><strong>Indicator (ii) — documented production deployments:</strong></p>
+<p><em>Experimental demonstrations (not production deployments):</em></p>
+<table>
+<thead>
+<tr>
+<th>Demonstration</th>
+<th>Source</th>
+<th>Source Type</th>
+<th>Verification</th>
+<th>What it establishes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Willow — below-threshold error correction, distance-7 surface-code memory</td>
+<td>Quantum error correction below the surface code threshold, Nature 638 (electronic 9 December 2024), DOI 10.1038/s41586-024-08449-y. Erratum 28 April 2026, DOI 10.1038/s41586-026-10559-8</td>
+<td>A</td>
+<td>D</td>
+<td>Experimental demonstration of error correction below threshold; logical-qubit lifetime improvement relative to the best physical qubit, of approximately 2.4× in the distance-7 configuration</td>
+</tr>
+<tr>
+<td>Neutral-atom architecture — fault-tolerant architecture for universal quantum computation</td>
+<td>A fault-tolerant neutral-atom architecture for universal quantum computation, Nature 649 (2026), pp. 39–46 (electronic 10 November 2025), DOI 10.1038/s41586-025-09848-5; correction 19 January 2026</td>
+<td>A</td>
+<td>D</td>
+<td>Experimental demonstration of below-threshold operation and multiple logical elements in a neutral-atom architecture</td>
+</tr>
+<tr>
+<td>Neutral-atom logical qubits</td>
+<td>Fault-tolerant operation and materials science with neutral atom logical qubits, npj Quantum Information 11, article 193 (5 December 2025), DOI 10.1038/s41534-025-01095-w</td>
+<td>A</td>
+<td>D</td>
+<td>Experimental demonstration of logical-qubit operation with logical performance exceeding physical performance in specified circuits</td>
+</tr>
+</tbody>
+</table>
+<p><em>Bounded claim: Within the scope of the sources reviewed, the demonstrations above establish experimental operation below the surface-code threshold and specific logical-qubit performance improvements. They do not establish a large-scale, fault-tolerant quantum computer, nor do they establish economically valuable computational advantage over classical methods.</em></p>
+<p><em>Documented production deployments (Q3) — D-Wave annealing, three distinct cases:</em></p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Classification</th>
+<th>Source</th>
+<th>Source Type</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pattison Food Group — delivery scheduling</td>
+<td>Production deployment (disclosed)</td>
+<td>D-Wave Systems, Form 10-K for FY2025 (SEC filing)</td>
+<td>B</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Ford Otosan — production deployment</td>
+<td>Vendor-reported production deployment</td>
+<td>D-Wave announcement, 31 March 2025</td>
+<td>C</td>
+<td>—</td>
+</tr>
+<tr>
+<td>BASF — materials project</td>
+<td>Proof of concept (completed) — not production deployment</td>
+<td>D-Wave announcement, 5 November 2025</td>
+<td>C</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><em>Classification rule. "Production deployment" requires documentary evidence of use embedded in ongoing operations. Vendor announcements (C) are recorded as vendor-reported; regulatory filings (B) establish that the company itself disclosed the deployment. Neither is treated as independent verification (D) of quantum advantage. Bounded claim: within the scope of the sources reviewed, no independently verified (D) evidence of quantum advantage over the best classical method was located for any of the cases above.</em></p>
+<p><em>Separation of quantum annealing from general-purpose quantum computing. D-Wave's annealing hardware is a specialised optimisation platform; it is not a general-purpose quantum computer, and evidence from annealing deployments cannot be generalised to general-purpose quantum computing.</em></p>
+<p><img alt="Figure 6 — Quantum computing: four maturity levels" src="figures/fig06_quantum_maturity_levels.png" /></p>
+<p><em>Figure 6. Quantum computing: four maturity levels reported separately, not collapsed into a composite score.</em></p>
+<p><img alt="Figure 7 — D-Wave annealing cases" src="figures/fig07_dwave_case_separation.png" /></p>
+<p><em>Figure 7. D-Wave annealing cases: separation of production deployment from proof of concept.</em></p>
+<p><strong>Indicator (iii) — revenue diversification.</strong> The quantum layer's revenue is concentrated in government, research, and laboratory-hardware segments. Commercial production revenue is documented but limited. <em>Bounded negative claim: within the scope of the sources reviewed, commercial production revenue remains a minority of the layer's total revenue.</em></p>
+<p><strong>Indicator (iv) — stable unit economics at scale.</strong> Not established. The quantum layer does not yet operate at commercial scale; unit economics are not a meaningful measure until large-scale fault-tolerant hardware and commercially valuable applications exist.</p>
+<p><strong>Resulting profile — four separate levels of maturity:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Experimental demonstration of error correction below threshold</td>
+<td>Achieved (Willow, Nature 638; neutral-atom demonstrations, Nature 649; npj QI 11)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Logical qubit reliability improvement over physical qubits</td>
+<td>Partially achieved (documented improvements)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Long fault-tolerant computations at scale</td>
+<td>Not achieved</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Economic value exceeding the best classical method on a commercially relevant problem</td>
+<td>Not achieved</td>
+</tr>
+</tbody>
+</table>
+<p>The layer is pre-commercial in general-purpose fault-tolerant computing (Levels 3 and 4 open) with documented production use in the specialised annealing domain.</p>
+<h3 id="44-principal-constraints">4.4 Principal Constraints</h3>
+<p>The principal constraint is not "algorithms" considered in isolation. The documented constraint set comprises:</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Constraint</th>
+<th>Source Type</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Error correction scaling</td>
+<td>A</td>
+<td>The gap between physical and logical qubits varies by architecture and code; not a fixed ratio</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Execution cost</td>
+<td>M + A</td>
+<td>Algorithms are not the sole issue — the gap between theoretical complexity, physical resources required, execution time, and precision is a documented barrier</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fabrication yield</td>
+<td>M</td>
+<td>Multi-qubit fabrication at scale remains an engineering constraint</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Cryogenic packaging and control at scale</td>
+<td>M</td>
+<td>Wiring, thermal management, and control-signal count scale nonlinearly</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Specialised talent</td>
+<td>M</td>
+<td>Global shortage — human-capital dependency</td>
+</tr>
+</tbody>
+</table>
+<p>These constraints interact: error-correction scaling is prerequisite to useful computation; execution cost depends on error correction and hardware scale; fabrication yield affects availability of qubits; talent constrains all four. No single constraint can be addressed in isolation.</p>
+<h3 id="45-marketing-claims-versus-verifiable-reality">4.5 Marketing Claims Versus Verifiable Reality</h3>
+<p><strong>Classification of common claims:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Classification</th>
+<th>Source Type</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Quantum advantage" / "quantum supremacy" achieved broadly</td>
+<td>Contradicted by documented absence of independent demonstration on useful problems</td>
+<td>M</td>
+<td>Within the scope of sources reviewed, no independently verified (D) demonstration of quantum advantage on a commercially relevant problem was located</td>
+</tr>
+<tr>
+<td>"Commercial quantum computers"</td>
+<td>Broader than documented deployment</td>
+<td>C + M</td>
+<td>Documented commercial systems are research-grade systems with laboratory or cloud-access customers; documented production deployment is limited to annealing</td>
+</tr>
+<tr>
+<td>"Quantum cloud" provides quantum advantage</td>
+<td>Broader than documented deployment</td>
+<td>C + M</td>
+<td>Cloud access provides access to hardware; access is not evidence of economic value</td>
+</tr>
+<tr>
+<td>Roadmap dates (2025, 2027, 2030)</td>
+<td>Not independently verified; historical roadmaps have been deferred</td>
+<td>M</td>
+<td>Vendor roadmaps are announcements (C); independent verification of schedule adherence is not documented</td>
+</tr>
+<tr>
+<td>"AI + quantum synergy"</td>
+<td>Not independently verified</td>
+<td>M</td>
+<td>Within the scope of sources reviewed, no documented, independently verified integration of quantum computing into AI workflows providing measurable value</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The D-Wave annealing case — separate treatment.</strong> D-Wave annealing is a specialised optimisation platform, not a general-purpose quantum computer. Documented production use in delivery scheduling (Pattison Food Group, B) and vendor-reported production use (Ford Otosan, C) establish that annealing platforms are used in production, not that quantum advantage over classical optimisation has been demonstrated.</p>
+<h3 id="46-actual-customer">4.6 Actual Customer</h3>
+<table>
+<thead>
+<tr>
+<th>Customer type</th>
+<th>What they purchase</th>
+<th>Source Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Government and research agencies</td>
+<td>Research contracts, access to systems</td>
+<td>C + M</td>
+</tr>
+<tr>
+<td>Hardware and infrastructure buyers</td>
+<td>Quantum systems for laboratories</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Cloud access and experimentation buyers</td>
+<td>Access to systems for exploratory work</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Commercial customers with documented production use</td>
+<td>Annealing systems deployed in ongoing operations</td>
+<td>B (Pattison); C (Ford Otosan)</td>
+</tr>
+<tr>
+<td>Proof-of-concept customers</td>
+<td>Bounded trial engagements</td>
+<td>C (e.g., BASF materials project)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Bounded claims:</em>
+- <em>Within the scope of the sources reviewed, no documented general-purpose, fault-tolerant quantum computer deployment is embedded in ongoing commercial operations.</em>
+- <em>Within the scope of the sources reviewed, no independently verified (D) evidence establishes economic value exceeding the best classical method for any commercial deployment.</em>
+- <em>The customer base is dominated by government, research, and experimental segments; commercial production customers represent a small, documented subset (annealing).</em></p>
+<hr />
+<h2 id="5-comparative-synthesis">5. Comparative Synthesis</h2>
+<p>This section compares the two layers structurally, along the six axes applied independently in Sections 3 and 4. The comparison does not assume technological or commercial convergence. The framework's three constraints remain in force.</p>
+<h3 id="51-axis-by-axis-structural-comparison">5.1 Axis-by-axis structural comparison</h3>
+<p><strong>Axis 1 — Actors and market structure.</strong></p>
+<p><em>Structural similarity.</em> Both layers exhibit concentration at the infrastructure level. In the LLM layer, compute and cloud infrastructure is concentrated at the hyperscaler level (B + M). In the quantum layer, specialised hardware inputs — dilution refrigeration, control electronics — are concentrated in a small number of specialised suppliers (M).</p>
+<p><em>Structural difference.</em> The LLM layer has three clearly distinguishable actor levels (foundation model / orchestration / application) with documented dependencies running between them. The quantum layer is structured primarily around hardware-modality classes rather than functional actor levels; the modality distinction is more consequential than the actor-level distinction.</p>
+<p><strong>Axis 2 — Value model and revenue sources.</strong></p>
+<p><em>Structural similarity.</em> Both layers contain revenue sources that span government, enterprise, and (for LLM) consumer segments. Both contain an element of category-M estimation in their market-size characterisations.</p>
+<p><em>Structural difference.</em> The LLM layer's revenue is documented across multiple commercial segments (B + C), with production revenue established. The quantum layer's revenue is documented primarily in government and research segments (C + M), with commercial production revenue documented only in the specialised annealing domain (B + C).</p>
+<p><strong>Axis 3 — Commercial maturity.</strong></p>
+<p><em>Structural similarity.</em> Both layers have documented production deployments (partial for LLM; limited to annealing for quantum) and open questions about unit economics at scale.</p>
+<p><em>Structural difference — the crucial one.</em> The LLM layer's commercial maturity is characterised by four indicators of which three are documented (i, ii partially, iii) and one is open (iv). The quantum layer's commercial maturity must be reported at four distinct levels that cannot be collapsed: experimental error correction (achieved), logical-qubit reliability (partially achieved), long fault-tolerant computation (not achieved), economic value on a useful problem (not achieved). This distinction reflects a qualitative difference in the nature of the maturity gap, not a mere degree of difference.</p>
+<p><strong>Axis 4 — Principal constraints.</strong></p>
+<p><em>Structural similarity.</em> Both layers have multi-constraint bottlenecks where reduction of one constraint without the others does not resolve the bottleneck.</p>
+<p><em>Structural difference — the nature of the constraint.</em> The LLM layer's constraints (reliability/hallucination, enterprise integration, inference economics) are operational and commercial — they concern the deployment of a technology that already functions. The quantum layer's constraints (error correction, execution cost, fabrication yield, cryogenic packaging, specialised talent) are technical and prerequisite — they concern the capability to build the technology at scale. This is a qualitative structural difference.</p>
+<p><strong>Axis 5 — Marketing claims versus verifiable reality.</strong></p>
+<p><em>Structural similarity.</em> Both layers exhibit marketing discourse whose scope exceeds documented deployment, and both have been the subject of a distinctive set of claims that cannot be traced to specific attributable sources within the scope of review.</p>
+<p><em>Structural difference.</em> In the LLM layer, the gap between marketing and documented practice is primarily about scope of capability (what the model can do versus what the model reliably does). In the quantum layer, the gap is primarily about maturity of the technology (what the technology could eventually do versus what it currently does).</p>
+<p><strong>Axis 6 — Actual customer.</strong></p>
+<p><em>Structural similarity.</em> Both layers have differentiated customers with distinct purchasing logic.</p>
+<p><em>Structural difference.</em> The LLM layer's customer base includes commercial customers with documented production use across multiple segments (enterprise, developer, consumer). The quantum layer's customer base is dominated by government, research, and experimental segments, with commercial production customers documented only in the annealing niche.</p>
+<p><img alt="Figure 8 — Comparative synthesis across the six axes" src="figures/fig08_comparative_matrix.png" /></p>
+<p><em>Figure 8. Comparative synthesis across the six axes.</em></p>
+<h3 id="52-structural-relationships-supported-by-evidence">5.2 Structural relationships supported by evidence</h3>
+<p>The following relationships are supported by the sources reviewed:</p>
+<ol>
+<li>
+<p><strong>Capital-intensity similarity.</strong> Both layers require significant capital investment at their respective infrastructure levels (B + M for LLM; M for quantum).</p>
+</li>
+<li>
+<p><strong>Dependency concentration similarity.</strong> Both layers contain dependency concentration at the infrastructure level. In the LLM layer this is compute and cloud (B + M); in the quantum layer it is specialised hardware inputs (M).</p>
+</li>
+<li>
+<p><strong>Constraint-nature difference.</strong> The LLM layer's constraints are primarily operational and commercial; the quantum layer's constraints are primarily technical and prerequisite. This is a structural distinction in the kind of constraint, not merely the size of the challenge.</p>
+</li>
+<li>
+<p><strong>Maturity-gap difference.</strong> The maturity gap between the two layers cannot be expressed as a single number. The framework reports it at the level of the four maturity indicators (LLM) and four maturity levels (quantum) separately.</p>
+</li>
+<li>
+<p><strong>Marketing-claim gap similarity.</strong> Both layers exhibit marketing discourse whose scope exceeds documented deployment (C + M).</p>
+</li>
+<li>
+<p><strong>Absence of documented integration.</strong> <em>Within the scope of the sources reviewed, and as of the evidence cut-off date, no documented, independently verified integration of LLM and quantum computing technologies providing measurable value was located.</em></p>
+</li>
+</ol>
+<h3 id="53-hypotheses-requiring-further-investigation">5.3 Hypotheses requiring further investigation</h3>
+<p>The following are hypotheses, not findings. They are recorded here to frame future research.</p>
+<p><strong>H1 — Middleware hypothesis.</strong> A middleware layer could mediate between LLM systems and quantum computing resources, providing translation or orchestration functions. Not tested in this paper.</p>
+<p><strong>H2 — Workflow-complementarity hypothesis.</strong> LLM capabilities could be leveraged in quantum computing workflows (e.g., in circuit design, error-correction code discovery, or experiment planning), or vice versa. No documented instance of measurable value located within the scope of this review.</p>
+<p><strong>H3 — Convergence-pathway hypothesis.</strong> The two layers could follow convergent commercial pathways if error correction in quantum computing is achieved at scale and if LLM integration requirements change in a way that motivates quantum adoption. Hypothesis for future investigation.</p>
+<p><strong>H4 — Divergence-pathway hypothesis.</strong> The two layers could follow structurally divergent commercial trajectories — the LLM layer consolidating as a commercial technology layer with broad adoption, the quantum layer consolidating as a specialised instrumentation layer. Hypothesis for future investigation.</p>
+<p><strong>H5 — Structural-similarity hypothesis.</strong> The structural similarities identified in §5.2 may generalise to other emerging technology layers. Testing this extension is a research task.</p>
+<p><img alt="Figure 9 — Convergence status: hypothesised, not established" src="figures/fig09_convergence_status.png" /></p>
+<p><em>Figure 9. Convergence status: hypothesised, not established.</em></p>
+<h3 id="54-what-the-comparative-synthesis-does-not-establish">5.4 What the comparative synthesis does not establish</h3>
+<p>The synthesis does not establish:</p>
+<ul>
+<li>that the two layers are converging, technologically or commercially;</li>
+<li>that a middleware layer is necessary, feasible, or commercially viable;</li>
+<li>that quantum computing is commercially mature, or commercially immature in any absolute sense;</li>
+<li>that quantum-ready applications exist for LLM workflows;</li>
+<li>that either layer's marketing claims are, in general, accurate or inaccurate.</li>
+</ul>
+<hr />
+<h2 id="6-discussion">6. Discussion</h2>
+<h3 id="61-industrial-architecture-implications">6.1 Industrial architecture implications</h3>
+<p>The comparison reveals that the two layers share a general industrial architecture — infrastructure concentration, layered value chains, and a commercial-to-research customer spectrum — while differing in the maturity of that architecture and in the nature of the primary constraints. A single-axis maturity comparison is insufficient. The framework's separation of maturity indicators (for LLM) and maturity levels (for quantum) reflects a general principle — that "maturity" is not one property but several.</p>
+<h3 id="62-market-and-value-chain-dynamics">6.2 Market and value-chain dynamics</h3>
+<p>The two layers exhibit similar concentration patterns but different substitution patterns. In the LLM layer, foundation models are substitutable via API switching, though switching costs vary (C + M). In the quantum layer, hardware modalities are largely non-interchangeable at the hardware level — a superconducting system and a photonic system solve problems through different physical mechanisms. The consequence is a structural difference in the buyer's position: LLM buyers can typically substitute between providers; quantum buyers often cannot.</p>
+<h3 id="63-dependency-and-control-structures">6.3 Dependency and control structures</h3>
+<p>In the LLM layer, dependencies primarily run downward — application developers depend on model providers, model providers depend on hyperscaler compute. These are commercial dependencies, largely reversible through substitution at the model layer. In the quantum layer, dependencies primarily run laterally and downward — hardware developers depend on specialised suppliers, and users depend on hardware modalities that are hard to substitute. These dependencies are technical and largely non-substitutable at the hardware level.</p>
+<h3 id="64-commercial-maturity-and-deployment-constraints">6.4 Commercial maturity and deployment constraints</h3>
+<p>The most consequential structural difference is in the nature of the deployment constraint. The LLM layer's deployment constraint is commercial and operational — the technology works, and the constraint is about deployment at scale. The quantum layer's deployment constraint is technical — the technology does not yet work at the scale required for the broad commercial applications it is discussed in relation to.</p>
+<h3 id="65-strategic-implications">6.5 Strategic implications</h3>
+<p>Three strategic implications follow from the comparative findings. These are inferences, not findings of the sources reviewed.</p>
+<p><strong>Inference 1 — Different investment horizons.</strong> Capital allocation in the LLM layer is oriented towards near-term commercial deployment; capital allocation in the quantum layer is oriented towards technical development toward a capability that does not yet exist at scale.</p>
+<p><strong>Inference 2 — Different types of commercial risk.</strong> The LLM layer's commercial risk is concentrated in unit economics and reliability at scale. The quantum layer's commercial risk is concentrated in the technical feasibility of error correction at scale.</p>
+<p><strong>Inference 3 — Asymmetric convergence viability.</strong> Any hypothesis of convergence between the two layers (H1–H5) would require the LLM layer to wait for a capability that does not yet exist in the quantum layer. This does not make convergence impossible; it establishes that convergence is currently constrained by the quantum layer's deployment constraint.</p>
+<h3 id="66-limits-of-cross-industry-comparison">6.6 Limits of cross-industry comparison</h3>
+<p>Three limits apply to any comparison between the two layers.</p>
+<p><strong>First</strong> — the layers are not directly comparable in maturity terms. Comparing a layer with documented commercial production use to a layer whose commercial viability is constrained by a technical prerequisite that does not yet exist at scale is a structural comparison, not a comparison of like with like.</p>
+<p><strong>Second</strong> — the comparison is bounded by evidence cut-off. Developments after 14 December 2026 are not accounted for.</p>
+<p><strong>Third</strong> — the framework does not measure technological capability. It measures industrial structure.</p>
+<hr />
+<h2 id="7-research-agenda">7. Research Agenda</h2>
+<p>This section sets out directions for future research. Nothing in this section is a finding of the present study.</p>
+<h3 id="71-convergence-mapping">7.1 Convergence mapping</h3>
+<p>A systematic convergence map — identifying where the LLM and quantum computing layers intersect in terms of value chains, dependencies, and technological interfaces — has not been constructed in this paper. Its construction is proposed as a research task, conditional on the comparative synthesis in Section 5 being extended with primary empirical work.</p>
+<h3 id="72-middleware-architecture">7.2 Middleware architecture</h3>
+<p>The hypothesis that a middleware layer could mediate between LLM systems and quantum computing resources is not tested here. It is proposed as a hypothesis for future investigation.</p>
+<h3 id="73-applied-research-and-development">7.3 Applied research and development</h3>
+<p>Applied research and development at the intersection of the two layers is proposed as a future direction. It is not proposed as an immediate step.</p>
+<h3 id="74-methodological-extension">7.4 Methodological extension</h3>
+<p>The six-axis framework and the A/B/C/M + D evidentiary classification are proposed as potentially applicable to other emerging technology layers. Testing this extension is a research task.</p>
+<h3 id="75-empirical-extension">7.5 Empirical extension</h3>
+<p>Primary empirical work — interviews with practitioners, quantitative analysis of deployment data, longitudinal study of the quantum layer's commercial development — would strengthen the framework's findings.</p>
+<hr />
+<h2 id="8-limitations">8. Limitations</h2>
+<h3 id="81-the-three-governing-constraints-explicit">8.1 The Three Governing Constraints (explicit)</h3>
+<p>Three constraints were adopted at the outset and are restated here in full:</p>
+<ol>
+<li>No convergence map is presented as a completed result before comparative synthesis is undertaken. Where the paper gestures towards convergence, it does so as a research agenda item, not as a finding.</li>
+<li>The term "quantum-ready" is not used to describe the current state of any industrial application.</li>
+<li>No final conclusions are drawn from the quantum computing layer until its industry file has been formally locked. The quantum analysis presented in Section 4 reflects the state of the industry analysis file at 14 December 2026, with corrections integrated.</li>
+</ol>
+<h3 id="82-evidence-limits-versus-methodology-limits">8.2 Evidence limits versus methodology limits</h3>
+<p><strong>Evidence limits</strong> concern what the sources reviewed can support. <strong>Methodology limits</strong> concern what the analytical framework can detect. An absence of documented evidence does not establish absence of the phenomenon; it establishes that the review did not find it.</p>
+<h3 id="83-scope-and-evidence-cut-off-limitations">8.3 Scope and evidence-cut-off limitations</h3>
+<p>The study analyses two industrial layers as of a fixed evidence cut-off date. It does not predict future developments.</p>
+<h3 id="84-negative-claim-limitations">8.4 Negative-claim limitations</h3>
+<p>Negative claims are bounded by the scope of the sources reviewed and the evidence cut-off. This applies in particular to claims about the absence of documented production deployments, the absence of demonstrated commercial advantage, and the absence of integrated LLM–quantum systems.</p>
+<h3 id="85-comparative-limitations">8.5 Comparative limitations</h3>
+<p>The comparative synthesis (Section 5) is structural, not technological. Comparative claims should not be read as claims about the technologies themselves.</p>
+<h3 id="86-quantum-layer-status">8.6 Quantum layer status</h3>
+<p>The quantum computing analysis in Section 4 is based on the industry analysis file at 14 December 2026 with identified corrections integrated. Where a claim is bounded by the scope of the sources reviewed, this is stated in the text.</p>
+<h3 id="87-what-the-paper-does-not-claim">8.7 What the paper does not claim</h3>
+<p>The paper does not claim:</p>
+<ul>
+<li>that LLM and quantum computing industries are converging;</li>
+<li>that a middleware layer is necessary or feasible;</li>
+<li>that quantum computing is commercially mature or commercially immature in any absolute sense;</li>
+<li>that either industry's marketing claims are, in general, accurate or inaccurate;</li>
+<li>that the six-axis framework is the only or best framework for analysing emerging technology industries.</li>
+</ul>
+<h3 id="88-search-log-limitation">8.8 Search log limitation</h3>
+<p>The present version does not preserve a complete search log (query strings, dates, hit counts) for the claims in Sections 3 and 4. The primary sources for those claims are the industry analysis files; the academic references added were verified by DOI or arXiv identifier, but a systematic query log for general discovery was not maintained. This is a documented limitation. Completing such a log is identified as an editorial task before journal submission.</p>
+<hr />
+<h2 id="9-conclusion">9. Conclusion</h2>
+<h3 id="91-answer-to-the-research-question">9.1 Answer to the research question</h3>
+<p>The paper asked what a structured, evidence-disciplined analysis of the industrial architecture of the LLM and quantum computing layers reveals about their respective commercial structures, and what can and cannot be inferred about their relationship. Three answers follow.</p>
+<p><strong>First</strong>, the six-axis framework, applied independently to each layer, reveals that the two layers share a general architectural pattern — infrastructure concentration, layered value chains, and differentiated customer bases — while differing qualitatively in the nature of their primary constraints and in the maturity of their commercial deployment.</p>
+<p><strong>Second</strong>, the framework's evidentiary classification (A/B/C/M source type; D verification status) allows the study to distinguish claims that are supported by peer-reviewed evidence from those that are supported by company announcements, market estimates, or bounded negative claims.</p>
+<p><strong>Third</strong>, the comparative synthesis identifies structural similarities (capital intensity, dependency concentration, marketing-claims gap) and structural differences (constraint nature, maturity structure, customer base composition) that are supported by the evidence reviewed. The synthesis does not establish technological or commercial convergence between the two layers as of the evidence cut-off date. Any convergence hypothesis is a research-agenda item (hypotheses H1–H5), not a finding of this paper.</p>
+<h3 id="92-contributions">9.2 Contributions</h3>
+<p>The paper makes three contributions. First, the six-axis framework, applicable to any emerging technology layer, with application rules that make the analysis reproducible. Second, the A/B/C/M + D evidentiary classification, which separates source origin from verification independence. Third, the discipline for negative claims, bounded by scope, which is argued to be necessary for responsible analysis of industries whose absence of documented evidence is often mistaken for evidence of absence.</p>
+<h3 id="93-comparative-findings-summarised">9.3 Comparative findings summarised</h3>
+<p>The two layers are structurally similar in capital intensity, in dependency concentration at the infrastructure level, and in the gap between marketing discourse and documented deployment. They are structurally different in the nature of their primary constraints (operational and commercial for LLM; technical and prerequisite for quantum computing), in the maturity structure of their commercial deployment (four indicators, three documented and one open for LLM; four levels, two achieved or partially achieved and two not for quantum), and in the composition of their customer base (broad commercial base for LLM; government and research dominated, with production use documented only in annealing, for quantum).</p>
+<h3 id="94-limits-of-conclusions">9.4 Limits of conclusions</h3>
+<p>The conclusions are bounded by the scope of the sources reviewed, by the evidence cut-off date, and by the framework's limits. They do not establish:</p>
+<ul>
+<li>the technical superiority or inferiority of either industry;</li>
+<li>the inevitability of any particular trajectory;</li>
+<li>the necessary or sufficient conditions for convergence;</li>
+<li>any specific investment or policy recommendation.</li>
+</ul>
+<p>The framework is a descriptive instrument, not a predictive or evaluative one. Its purpose is to make visible what is documented, what is inferred, what is hypothesised, and what remains an open research question — and to constrain claims about the two layers accordingly.</p>
+<hr />
+<h2 id="references">References</h2>
+<h3 id="section-1-theoretical-framing">Section 1 — Theoretical framing</h3>
+<ul>
+<li>Bresnahan, T.F. &amp; Trajtenberg, M. (1995). General purpose technologies 'Engines of growth'? <em>Journal of Econometrics</em>, 65(1), 83–108. DOI: 10.1016/0304-4076(94)01598-T</li>
+<li>Gawer, A. &amp; Cusumano, M.A. (2014). Industry platforms and ecosystem innovation. <em>Journal of Product Innovation Management</em>, 31(3), 417–433. DOI: 10.1111/jpim.12105</li>
+<li>Geels, F.W. (2002). Technological transitions as evolutionary reconfiguration processes: a multi-level perspective and a case-study. <em>Research Policy</em>, 31(8–9), 1257–1274. DOI: 10.1016/S0048-7333(01)00162-8</li>
+<li>Jacobides, M.G., Cennamo, C. &amp; Gawer, A. (2018). Towards a theory of ecosystems. <em>Strategic Management Journal</em>, 39(8), 2255–2276. DOI: 10.1002/smj.2904</li>
+<li>Teece, D.J. (1986). Profiting from technological innovation: implications for integration, collaboration, licensing and public policy. <em>Research Policy</em>, 15(6), 285–305. DOI: 10.1016/0048-7333(86)90027-2</li>
+</ul>
+<h3 id="section-3-llm-industry">Section 3 — LLM industry</h3>
+<ul>
+<li>Bommasani, R. et al. (2021). On the opportunities and risks of foundation models. arXiv:2108.07258.</li>
+<li>Brynjolfsson, E., Li, D. &amp; Raymond, L.R. (2023). Generative AI at work. NBER Working Paper 31161. DOI: 10.3386/w31161</li>
+<li>Dell'Acqua, F. et al. (2023). Navigating the jagged technological frontier. Harvard Business School Working Paper 24-013.</li>
+<li>Ji, Z. et al. (2023). Survey of hallucination in natural language generation. <em>ACM Computing Surveys</em>, 55(12), 1–38. DOI: 10.1145/3571730</li>
+<li>Lewis, P. et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. <em>NeurIPS 2020</em>. arXiv:2005.11401.</li>
+<li>Noy, S. &amp; Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. <em>Science</em>, 381(6654), 187–192. DOI: 10.1126/science.adh2586</li>
+<li>Peng, S., Kalliamvakou, E., Cihon, P. &amp; Demirer, M. (2023). The impact of AI on developer productivity: evidence from GitHub Copilot. arXiv:2302.06590.</li>
+<li>Amazon Web Services (28 September 2023). <em>Amazon Bedrock is now generally available</em>. AWS News Blog. Source Type C.</li>
+<li>GitHub. Corporate Copilot adoption disclosures (individual dated announcements). Source Type C.</li>
+<li>LangChain. Public repository and technical documentation (github.com/langchain-ai/langchain, consulted 14 December 2026). Source Type C.</li>
+</ul>
+<h3 id="section-4-quantum-computing-industry">Section 4 — Quantum computing industry</h3>
+<ul>
+<li>Google Quantum AI (2024/2025). <em>Quantum error correction below the surface code threshold</em>. Nature, 638 (electronic 9 December 2024). DOI: 10.1038/s41586-024-08449-y. Erratum (28 April 2026), DOI: 10.1038/s41586-026-10559-8.</li>
+<li><em>A fault-tolerant neutral-atom architecture for universal quantum computation</em>. Nature, 649 (2026), pp. 39–46 (electronic 10 November 2025). DOI: 10.1038/s41586-025-09848-5. Publisher correction, 19 January 2026.</li>
+<li><em>Fault-tolerant operation and materials science with neutral atom logical qubits</em>. npj Quantum Information, 11, article 193 (5 December 2025). DOI: 10.1038/s41534-025-01095-w.</li>
+<li>McKinsey &amp; Company (2025). <em>The Year of Quantum: From concept to reality in 2025</em>. Source Type M.</li>
+<li>CNAS (March 2026). Report on helium-3 dependency in dilution refrigeration for quantum platforms. Source Type M.</li>
+<li>D-Wave Systems Inc. Form 10-K for the fiscal year ended 2025 (SEC filing). Source Type B.</li>
+<li>D-Wave Systems Inc. (31 March 2025). Announcement on Ford Otosan production deployment. Source Type C.</li>
+<li>D-Wave Systems Inc. (5 November 2025). Announcement on BASF proof-of-concept completion. Source Type C.</li>
+</ul>
+<hr />
+<h2 id="appendix-a-claim-registry-excerpt">Appendix A — Claim Registry (excerpt)</h2>
+<table>
+<thead>
+<tr>
+<th>Claim ID</th>
+<th>Claim (abbreviated)</th>
+<th>Type</th>
+<th>Source</th>
+<th>Source Type</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LLM-3.1-01</td>
+<td>Three actor levels in LLM layer</td>
+<td>Evidence (structural classification)</td>
+<td>LLM Industry file; Bommasani et al. (2021)</td>
+<td>M + A</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.1-02</td>
+<td>Compute-and-cloud dependency runs from all layers to hyperscalers</td>
+<td>Evidence</td>
+<td>Hyperscaler capex filings; sector analyses</td>
+<td>B + M</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.1-03</td>
+<td>Orchestration may create switching costs independent of model quality</td>
+<td>Hypothesis</td>
+<td>LangChain / LlamaIndex docs; Lewis et al. (2020)</td>
+<td>C + A</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.3-01</td>
+<td>Coding assistance: experimental evidence of productivity under study conditions</td>
+<td>Evidence (Q1)</td>
+<td>Peng et al. (2023)</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>LLM-3.3-02</td>
+<td>Writing tasks: experimental evidence of productivity effects</td>
+<td>Evidence (Q1)</td>
+<td>Noy &amp; Zhang (2023)</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>LLM-3.3-03</td>
+<td>Knowledge work: experimental evidence of GenAI effects</td>
+<td>Evidence (Q1)</td>
+<td>Dell'Acqua et al. (2023)</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>LLM-3.3-04</td>
+<td>GitHub Copilot enterprise adoption (vendor-reported)</td>
+<td>Evidence (Q3, vendor-reported)</td>
+<td>GitHub corporate disclosures</td>
+<td>C</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.3-05</td>
+<td>AWS Bedrock general availability</td>
+<td>Evidence (Q2, commercial availability)</td>
+<td>AWS, 28 September 2023</td>
+<td>C</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.3-06</td>
+<td>Level 1 enterprise API customer counts</td>
+<td>Bounded negative claim</td>
+<td>No specific dated disclosure located</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.3-07</td>
+<td>Language-related tasks: production deployment at scale</td>
+<td>Bounded negative claim</td>
+<td>No production-scale disclosure located</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.3-08</td>
+<td>Autonomous agent production deployment</td>
+<td>Bounded negative claim</td>
+<td>No independent production-scale evidence located</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.3-09</td>
+<td>Stable unit economics at scale</td>
+<td>Bounded negative claim (open indicator)</td>
+<td>No source reviewed establishes</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LLM-3.5-01</td>
+<td>"Fully autonomous companies"</td>
+<td>Discourse pattern</td>
+<td>Reviewed sector commentary (M); general vendor marketing (C)</td>
+<td>M + C</td>
+<td>Broader than documented deployment</td>
+</tr>
+<tr>
+<td>LLM-3.5-02</td>
+<td>"Total team replacement"</td>
+<td>Discourse pattern</td>
+<td>Reviewed sector commentary (M)</td>
+<td>M</td>
+<td>Broader than documented deployment</td>
+</tr>
+<tr>
+<td>LLM-3.5-03</td>
+<td>"Absolute reasoning capability"</td>
+<td>Discourse pattern</td>
+<td>Reviewed sector commentary (M)</td>
+<td>M</td>
+<td>Not independently verified</td>
+</tr>
+<tr>
+<td>Q-4.1-01</td>
+<td>Five hardware-modality classes</td>
+<td>Evidence (structural)</td>
+<td>Quantum Industry file</td>
+<td>M + C</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.1-02</td>
+<td>He-3 dependency applies to dilution refrigeration platforms (superconducting and semiconducting-spin), not general</td>
+<td>Evidence (partial dependency)</td>
+<td>CNAS, March 2026</td>
+<td>M</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.2-01</td>
+<td>Quantum-computing company revenue estimated at US$650–750m (2024)</td>
+<td>Evidence (market estimate)</td>
+<td>McKinsey, 2025</td>
+<td>M</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.2-02</td>
+<td>D-Wave revenue from production deployments</td>
+<td>Evidence (Q3, vendor-disclosed)</td>
+<td>D-Wave 10-K FY2025</td>
+<td>B</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.3-01</td>
+<td>Willow: error correction below threshold</td>
+<td>Evidence (Q1, experimental)</td>
+<td>Nature 638; erratum Nature (2026)</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>Q-4.3-02</td>
+<td>Neutral-atom architecture: below-threshold operation</td>
+<td>Evidence (Q1, experimental)</td>
+<td>Nature 649; correction 19 Jan 2026</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>Q-4.3-03</td>
+<td>Neutral-atom logical-qubit operation</td>
+<td>Evidence (Q1, experimental)</td>
+<td>npj QI 11, article 193</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>Q-4.3-04</td>
+<td>Pattison Food Group: production deployment</td>
+<td>Evidence (Q3, disclosed)</td>
+<td>D-Wave 10-K FY2025</td>
+<td>B</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.3-05</td>
+<td>Ford Otosan: production deployment</td>
+<td>Evidence (Q3, vendor-reported)</td>
+<td>D-Wave, 31 March 2025</td>
+<td>C</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.3-06</td>
+<td>BASF: proof of concept</td>
+<td>Evidence (PoC, not production)</td>
+<td>D-Wave, 5 November 2025</td>
+<td>C</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.3-07</td>
+<td>Large-scale fault-tolerant quantum computing achieved</td>
+<td>Bounded negative claim</td>
+<td>No source reviewed establishes</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.3-08</td>
+<td>Economic value exceeding best classical method on commercially relevant problem</td>
+<td>Bounded negative claim</td>
+<td>No source reviewed establishes</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Q-4.5-01</td>
+<td>"Quantum advantage" achieved broadly</td>
+<td>Contradicted</td>
+<td>No independent (D) demonstration on useful problems located</td>
+<td>M</td>
+<td>—</td>
+</tr>
+<tr>
+<td>C-5.1-01</td>
+<td>Structural similarity: capital intensity</td>
+<td>Inference</td>
+<td>Derived from §3.1 and §4.1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>C-5.1-02</td>
+<td>Structural difference: nature of primary constraints</td>
+<td>Inference</td>
+<td>Derived from §3.4 and §4.4</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>C-5.1-03</td>
+<td>Absence of documented LLM–quantum integration</td>
+<td>Bounded negative claim</td>
+<td>No documented independently verified integration located</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>End of manuscript.</strong></p>
+</body>
+</html>

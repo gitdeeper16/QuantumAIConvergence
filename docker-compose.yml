@@ -1,0 +1,21 @@
+
+docker-compose.yml
+
+
+
+This file is intentionally minimal. The repository contains an
+
+academic manuscript, not a running service. It is retained only
+
+to keep the repository structure consistent.
+
+
+
+If a future need arises to serve a rendered version of the
+
+manuscript (e.g., via MkDocs or a static site generator), the
+
+service definition would be added here.
+
+version: "3.8"
+services: {}

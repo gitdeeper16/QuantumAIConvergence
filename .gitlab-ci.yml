@@ -1,0 +1,24 @@
+
+GitLab CI — Quantum-AI Convergence Manuscript
+
+
+
+This pipeline verifies that the manuscript and its figures are
+
+present and consistent. It does NOT build or deploy software.
+
+stages:
+
+· verify
+
+verify_manuscript:
+stage: verify
+image: alpine:latest
+script:
+- echo "Verifying manuscript presence..."
+- test -f paper/industrial_architecture_llm_quantum_v1.0.md || (echo "Manuscript missing" && exit 1)
+- echo "Verifying figures..."
+- for f in figures/fig01_six_axis_framework.png figures/fig02_evidence_classification.png figures/fig03_llm_three_levels.png figures/fig04_llm_constraints.png figures/fig05_quantum_stack.png figures/fig06_quantum_maturity_levels.png figures/fig07_dwave_case_separation.png figures/fig08_comparative_matrix.png figures/fig09_convergence_status.png; do test -f "$f" || (echo "Missing: $f" && exit 1); done
+- echo "Verifying DOI in manuscript..."
+- grep -q "10.5281/zenodo.25184826" paper/industrial_architecture_llm_quantum_v1.0.md || (echo "DOI missing" && exit 1)
+- echo "All checks passed."
