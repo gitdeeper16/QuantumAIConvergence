@@ -475,3 +475,19 @@ DOI: 10.5281/zenodo.25184826 · ORCID: 0009-0003-8903-0029
 Manuscript complete. Pending publication.
 
 </div>
+
+---
+
+## Mobile reports view
+
+<p align="center">
+  <a href="netlify/assets/site-desktop-v1.0.png">
+    <img src="netlify/assets/site-preview-v1.0-opt.png" alt="Quantum-AI Convergence v1.0: mobile view" width="320">
+  </a>
+</p>
+
+<p align="center">
+  <em>Quantum-AI Convergence v1.0: manuscript reports on mobile. Select the image to open the full desktop page.</em>
+</p>
+
+---
