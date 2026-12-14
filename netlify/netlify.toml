@@ -1,0 +1,38 @@
+# netlify.toml — Quantum-AI Convergence website
+#
+# Static site for the Quantum-AI Convergence manuscript.
+# Deploy with: https://app.netlify.com → drag this folder
+
+[build]
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/paper"
+  to = "/documentation.html"
+  status = 200
+
+[[redirects]]
+  from = "/doi"
+  to = "https://doi.org/10.6084/m9.figshare.35314810"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/zenodo"
+  to = "https://doi.org/10.5281/zenodo.25184826"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+[[headers]]
+  for = "*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

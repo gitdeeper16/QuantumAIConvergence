@@ -1,0 +1,116 @@
+{
+  "name": "Quantum-AI Convergence",
+  "full_name": "Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries",
+  "version": "1.0",
+  "date": "2026-12-14",
+  "evidence_cutoff": "2026-12-14",
+  "author": "Samir Baladi",
+  "affiliation": "Ronin Institute / Rite of Renaissance",
+  "orcid": "0009-0003-8903-0029",
+  "email": "gitdeeper@gmail.com",
+  "website": "https://quantumaiconvergence.netlify.app",
+  "github": "https://github.com/gitdeeper16/QuantumAIConvergence",
+  "doi": "10.5281/zenodo.25184826",
+  "doi_status": "reserved — registered at publication",
+  "doi_figshare": "10.6084/m9.figshare.35314810",
+  "doi_figshare_status": "published 2026-12-14",
+  "doi_osf": null,
+  "doi_osf_status": "pending moderation (MetaArXiv)",
+  "doi_arxiv": null,
+  "license": "CC BY 4.0 (docs/paper) + MIT (code)",
+  "status": "v1.0 (Full Manuscript) — 759 lines — 9 figures — 20 references — manuscript complete",
+  "research_questions": 1,
+  "sections": 9,
+  "figures": 9,
+  "references": 20,
+  "framework": {
+    "name": "Six-Axis Framework",
+    "axes": [
+      "Actors and Market Structure",
+      "Value Model and Revenue Sources",
+      "Commercial Maturity",
+      "Principal Constraints",
+      "Marketing Claims versus Verifiable Reality",
+      "Actual Customer"
+    ]
+  },
+  "evidentiary_classification": {
+    "source_types": ["A", "B", "C", "M"],
+    "verification_status": ["D", "—"],
+    "per_claim_coding": true
+  },
+  "key_findings": [
+    "O1: LLM layer is commercially active with documented production use; stable unit economics at scale remains open.",
+    "O2: Quantum layer is pre-commercial in general-purpose fault-tolerant computing; production use documented only in the annealing domain.",
+    "O3: Structural similarity: capital intensity, dependency concentration, marketing-claims gap.",
+    "O4: Structural difference: constraint nature (operational/commercial vs. technical/prerequisite) and maturity structure (four indicators vs. four levels).",
+    "O5: Absence of documented, independently verified LLM–quantum integration providing measurable value.",
+    "O6: D-Wave annealing is a separate case: production use documented, but not generalisable to general-purpose quantum computing."
+  ],
+  "manuscript": {
+    "file": "paper/industrial_architecture_llm_quantum_v1.0.md",
+    "line_count": 759,
+    "sections": [
+      "Abstract",
+      "1. Introduction",
+      "2. Methodology",
+      "3. LLM Industry Analysis",
+      "4. Quantum Computing Industry Analysis",
+      "5. Comparative Synthesis",
+      "6. Discussion",
+      "7. Research Agenda",
+      "8. Limitations",
+      "9. Conclusion",
+      "References",
+      "Appendix A — Claim Registry (excerpt)"
+    ]
+  },
+  "figures_list": [
+    "fig01_six_axis_framework.png",
+    "fig02_evidence_classification.png",
+    "fig03_llm_three_levels.png",
+    "fig04_llm_constraints.png",
+    "fig05_quantum_stack.png",
+    "fig06_quantum_maturity_levels.png",
+    "fig07_dwave_case_separation.png",
+    "fig08_comparative_matrix.png",
+    "fig09_convergence_status.png"
+  ],
+  "governing_constraints": [
+    "No convergence map is presented as a completed result before comparative synthesis is undertaken.",
+    "The term 'quantum-ready' is not used to describe the current state of any industrial application.",
+    "No final conclusions are drawn from the quantum computing layer until its industry file has been formally locked."
+  ],
+  "bounded_negative_claims": [
+    "Within the scope of the sources reviewed, no specific dated disclosure of Level-1 enterprise API customer counts was located.",
+    "Within the scope of the sources reviewed, no production-scale deployment disclosure for language-related tasks was located at the granularity required.",
+    "Within the scope of the sources reviewed, no independent production-scale evidence of autonomous agent deployment was located.",
+    "Within the scope of the sources reviewed, no source establishes stable unit economics at scale across the LLM layer.",
+    "Within the scope of the sources reviewed, no large-scale fault-tolerant quantum computer was documented.",
+    "Within the scope of the sources reviewed, no economic value exceeding the best classical method on a commercially relevant problem was documented.",
+    "Within the scope of the sources reviewed, no documented, independently verified integration of LLM and quantum computing technologies providing measurable value was located."
+  ],
+  "related_works": {
+    "cryptodiversity": {
+      "doi": "10.5281/zenodo.25034665",
+      "title": "CryptoDiversity: Cryptographic Assumption Concentration and Dependency Risk Analysis",
+      "website": "https://cryptodiversity.netlify.app"
+    },
+    "resilience_dynamics": {
+      "doi": "10.5281/zenodo.25125811",
+      "title": "Resilience Dynamics: Functional Capability and Recovery Dynamics under Function-Level Dependency Failure",
+      "website": "https://resiliencedynamics.netlify.app"
+    }
+  },
+  "links": {
+    "github": "https://github.com/gitdeeper16/QuantumAIConvergence",
+    "zenodo": "https://doi.org/10.5281/zenodo.25184826",
+    "figshare": "https://doi.org/10.6084/m9.figshare.35314810",
+    "osf": null,
+    "website": "https://quantumaiconvergence.netlify.app"
+  },
+  "citation": {
+    "apa": "Baladi, S. (2026). Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25184826",
+    "bibtex": "@misc{baladi2026quantumai, author = {Baladi, Samir}, title = {Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries}, year = {2026}, version = {1.0}, publisher = {Zenodo}, doi = {10.5281/zenodo.25184826}, url = {https://doi.org/10.5281/zenodo.25184826}}"
+  }
+}
