@@ -1,0 +1,396 @@
+# ============================================================
+# Project Metadata — Quantum-AI Convergence Manuscript
+# ============================================================
+# This file documents the manuscript's identity, status,
+# structure, evidentiary framework, and governing constraints.
+# It is intended as a machine-readable companion to the
+# manuscript and as a record of the editorial decisions
+# that shaped it.
+# ============================================================
+
+project:
+  name: "Quantum-AI Convergence"
+  folder: "Quantum_AI_Convergence"
+  root: "/storage/emulated/0/Download/Quantum_AI_Convergence"
+  created: "2026-12-14"
+  status: "manuscript-complete"
+
+manuscript:
+  title: "Industrial Architecture of Two Emerging Technology Layers: A Six-Axis Comparative Framework for LLM and Quantum Computing Industries"
+  short_title: "Industrial Architecture of LLM and Quantum Computing Layers"
+  version: "v1.0 (Full Manuscript)"
+  date: "2026-12-14"
+  evidence_cutoff: "2026-12-14"
+  language: "English (International / British spelling)"
+  format: "Markdown"
+  file: "paper/industrial_architecture_llm_quantum_v1.0.md"
+  line_count: 759
+  sections:
+    - "Abstract"
+    - "1. Introduction"
+    - "2. Methodology"
+    - "3. LLM Industry Analysis"
+    - "4. Quantum Computing Industry Analysis"
+    - "5. Comparative Synthesis"
+    - "6. Discussion"
+    - "7. Research Agenda"
+    - "8. Limitations"
+    - "9. Conclusion"
+    - "References"
+    - "Appendix A — Claim Registry (excerpt)"
+
+author:
+  name: "Samir Baladi"
+  affiliation: "Ronin Institute / Rite of Renaissance"
+  role: "Author and coordinating editor"
+  orcid: null        # to be added if available
+  email: null        # to be added if available
+
+editorial:
+  academic_editor: "Assigned (per editorial record, 14 December 2026)"
+  review_status: "Phase One accepted (conditional corrections integrated)"
+  review_history:
+    - version: "v1.0"
+      decision: "Major Revision"
+      date: "2026-12-14"
+    - version: "v1.1"
+      decision: "Conditional Acceptance — targeted corrections"
+      date: "2026-12-14"
+    - version: "v1.2"
+      decision: "Conditional Acceptance — two targeted corrections"
+      date: "2026-12-14"
+    - version: "v1.3"
+      decision: "Acceptance pending verification of two corrections"
+      date: "2026-12-14"
+    - version: "v1.3-final"
+      decision: "Phase One accepted; Full Manuscript Completion authorised"
+      date: "2026-12-14"
+
+framework:
+  name: "Six-Axis Framework"
+  axes:
+    - id: 1
+      name: "Actors and Market Structure"
+      includes: "value-capture points, dependency relationships"
+    - id: 2
+      name: "Value Model and Revenue Sources"
+      includes: "revenue disaggregated by customer type and actor position"
+    - id: 3
+      name: "Commercial Maturity"
+      includes: "four separable indicators (paying customers; production deployments; revenue diversification; stable unit economics)"
+    - id: 4
+      name: "Principal Constraints"
+      includes: "set of interrelated constraints, not a single bottleneck unless sources converge"
+    - id: 5
+      name: "Marketing Claims versus Verifiable Reality"
+      includes: "attribution to specific claims or discourse patterns; classification rules"
+    - id: 6
+      name: "Actual Customer"
+      includes: "classification by nature of purchase (production vs PoC)"
+
+evidentiary_framework:
+  source_types:
+    - code: "A"
+      description: "Peer-reviewed scientific publication"
+    - code: "B"
+      description: "Regulatory filing or formal corporate disclosure"
+    - code: "C"
+      description: "Company announcement or vendor-reported case"
+    - code: "M"
+      description: "Market, industry, or policy report"
+  verification_status:
+    - code: "D"
+      description: "Independent verification by a party independent of the claim-maker"
+    - code: "—"
+      description: "Not independently verified within the scope of review"
+  per_claim_coding: true
+  claim_registry: "Appendix A (excerpt); full registry retained internally"
+
+governing_constraints:
+  - id: 1
+    text: "No convergence map is presented as a completed result before comparative synthesis is undertaken."
+  - id: 2
+    text: "The term 'quantum-ready' is not used to describe the current state of any industrial application; where it appears, it denotes an architectural hypothesis."
+  - id: 3
+    text: "No final conclusions are drawn from the quantum computing layer until its industry file has been formally locked."
+
+hypotheses:
+  - id: "H1"
+    text: "A middleware layer could mediate between LLM systems and quantum computing resources."
+    status: "not tested; research agenda"
+  - id: "H2"
+    text: "LLM capabilities could be leveraged in quantum computing workflows (or vice versa)."
+    status: "no documented measurable value located"
+  - id: "H3"
+    text: "The two layers could follow convergent commercial pathways under specified conditions."
+    status: "hypothesis for future investigation"
+  - id: "H4"
+    text: "The two layers could follow structurally divergent commercial trajectories."
+    status: "hypothesis for future investigation"
+  - id: "H5"
+    text: "The structural similarities identified may generalise to other emerging technology layers."
+    status: "research task"
+
+bounded_negative_claims:
+  - "Within the scope of the sources reviewed, no specific dated disclosure of Level-1 enterprise API customer counts was located."
+  - "Within the scope of the sources reviewed, no production-scale deployment disclosure for language-related tasks was located at the granularity required."
+  - "Within the scope of the sources reviewed, no independent production-scale evidence of autonomous agent deployment was located."
+  - "Within the scope of the sources reviewed, no source establishes stable unit economics at scale across the LLM layer."
+  - "Within the scope of the sources reviewed, no large-scale fault-tolerant quantum computer was documented."
+  - "Within the scope of the sources reviewed, no economic value exceeding the best classical method on a commercially relevant problem was documented."
+  - "Within the scope of the sources reviewed, no documented, independently verified integration of LLM and quantum computing technologies providing measurable value was located."
+
+figures:
+  folder: "figures/"
+  count: 9
+  items:
+    - file: "fig01_six_axis_framework.png"
+      figure: "Figure 1"
+      section: "Section 2"
+      description: "The six-axis framework applied independently to each industrial layer."
+    - file: "fig02_evidence_classification.png"
+      figure: "Figure 2"
+      section: "Section 2.3"
+      description: "Two-dimension evidentiary classification: source type (A/B/C/M) and verification status (D / —)."
+    - file: "fig03_llm_three_levels.png"
+      figure: "Figure 3"
+      section: "Section 3.1"
+      description: "LLM industry: three actor levels and six dimensions of value control and dependency."
+    - file: "fig04_llm_constraints.png"
+      figure: "Figure 4"
+      section: "Section 3.4"
+      description: "LLM industry: three interrelated constraints on enterprise deployment."
+    - file: "fig05_quantum_stack.png"
+      figure: "Figure 5"
+      section: "Section 4.1"
+      description: "Quantum computing industry: six-level vertical stack and five hardware modalities."
+    - file: "fig06_quantum_maturity_levels.png"
+      figure: "Figure 6"
+      section: "Section 4.3"
+      description: "Quantum computing: four maturity levels reported separately."
+    - file: "fig07_dwave_case_separation.png"
+      figure: "Figure 7"
+      section: "Section 4.3"
+      description: "D-Wave annealing cases: separation of production deployment from proof of concept."
+    - file: "fig08_comparative_matrix.png"
+      figure: "Figure 8"
+      section: "Section 5"
+      description: "Comparative synthesis across the six axes."
+    - file: "fig09_convergence_status.png"
+      figure: "Figure 9"
+      section: "Section 5.3"
+      description: "Convergence status: hypothesised, not established."
+
+references_primary:
+  - "Bresnahan & Trajtenberg (1995), Journal of Econometrics, DOI: 10.1016/0304-4076(94)01598-T"
+  - "Gawer & Cusumano (2014), Journal of Product Innovation Management, DOI: 10.1111/jpim.12105"
+  - "Geels (2002), Research Policy, DOI: 10.1016/S0048-7333(01)00162-8"
+  - "Jacobides, Cennamo & Gawer (2018), Strategic Management Journal, DOI: 10.1002/smj.2904"
+  - "Teece (1986), Research Policy, DOI: 10.1016/0048-7333(86)90027-2"
+  - "Bommasani et al. (2021), arXiv:2108.07258"
+  - "Brynjolfsson, Li & Raymond (2023), NBER WP 31161, DOI: 10.3386/w31161"
+  - "Dell'Acqua et al. (2023), HBS WP 24-013"
+  - "Ji et al. (2023), ACM Computing Surveys, DOI: 10.1145/3571730"
+  - "Lewis et al. (2020), NeurIPS 2020, arXiv:2005.11401"
+  - "Noy & Zhang (2023), Science, DOI: 10.1126/science.adh2586"
+  - "Peng, Kalliamvakou, Cihon & Demirer (2023), arXiv:2302.06590"
+  - "Google Quantum AI (2024/2025), Nature 638, DOI: 10.1038/s41586-024-08449-y (erratum: 10.1038/s41586-026-10559-8)"
+  - "Nature 649 (2026), DOI: 10.1038/s41586-025-09848-5 (publisher correction, 19 January 2026)"
+  - "npj Quantum Information 11, article 193 (5 December 2025), DOI: 10.1038/s41534-025-01095-w"
+  - "McKinsey & Company (2025), The Year of Quantum: From concept to reality in 2025"
+  - "CNAS (March 2026), helium-3 dependency report"
+  - "D-Wave Systems Inc., Form 10-K for FY2025 (SEC filing)"
+  - "D-Wave Systems Inc. (31 March 2025), Ford Otosan announcement"
+  - "D-Wave Systems Inc. (5 November 2025), BASF PoC announcement"
+
+license:
+  code: "MIT"
+  documentation: "CC BY 4.0"
+  note: "License applies to the manuscript, its metadata, and associated analytical files."
+
+identifiers:
+  doi_placeholder: "10.5281/zenodo.25184826"   # reserved via Zenodo, to be registered at publication
+  zenodo_placeholder: null      # to be assigned at deposit
+  arxiv_placeholder: null       # to be assigned at preprint submission
+
+file_inventory:
+  manuscript: "paper/industrial_architecture_llm_quantum_v1.0.md"
+  metadata: "paper/metadata.yml"
+  readme: "paper/README.md (to be created)"
+  figures_dir: "figures/"
+  figures_count: 9
+  references_dir: "references/ (to be populated)"
+  sections_dir: "sections/ (optional split files)"
+  drafts_dir: "drafts/ (v1.0 → v1.3 history)"
+  final_dir: "final/ (submission-ready package)"
+  logs_dir: "logs/ (CHANGELOG.md to be created)"
+
+# ============================================================
+# Research Lineage — Continuity across projects
+# ============================================================
+# Documents the methodological continuity between the three
+# projects in this research programme. Each project has its own
+# question, scope, and evidence base. The lineage is descriptive,
+# not a commitment to a unified programme.
+
+research_lineage:
+  - project: "CryptoDiversity"
+    versions: "v0.1.0 → v0.8.0"
+    doi_all_versions: "10.5281/zenodo.25034664"
+    doi_final_version: "10.5281/zenodo.25122296"
+    status: "complete — no v0.9.0 planned"
+    research_question: "How concentrated are cryptographic assumptions across a software stack, and what is the resulting dependency risk?"
+    contribution: "Measurement framework (HHI, Impact, Exposure, ImplImpact); dependency-aware analysis; migration scheduling (v0.8.0)."
+    experiments_executed: ["D-001", "D-002", "D-003", "D-004", "D-005", "D-006", "V3-05", "V4-01", "V5-01", "V6-01", "V7-01", "V8-01"]
+    test_suite: "571 tests, 86% statement coverage"
+    open_questions_count: 9
+    relationship_to_next: "Provides the methodological pattern: structured measurement, explicit evidentiary discipline, bounded negative claims. Does not provide data or claims used directly in later projects."
+
+  - project: "Resilience Dynamics"
+    version: "v0.2"
+    doi: "10.5281/zenodo.25125811"
+    status: "published"
+    research_question: "How do functional capabilities degrade and recover under function-level dependency failure?"
+    contribution: "Functional capability and recovery dynamics modelling; pre-experiment specification."
+    internal_history: "An internal v0.1 was reviewed and rejected before deposit; its corrections are documented in Appendix B of the note."
+    relationship_to_next: "Extends the dependency-focused analysis of CryptoDiversity into a dynamic (recovery) frame. Provides the functional-dependency lens that informs the six-axis framework's Axis 1 — but does not supply specific data used in Quantum-AI Convergence."
+
+  - project: "Quantum-AI Convergence"
+    version: "v1.0"
+    doi: "10.5281/zenodo.25184826"
+    doi_status: "reserved — registered at publication"
+    status: "manuscript complete — pending publication"
+    research_question: "What does a structured, evidence-disciplined analysis of the industrial architecture of the LLM and quantum computing layers reveal about their respective commercial structures, and what can and cannot be inferred about their relationship?"
+    contribution: "Six-axis comparative framework; A/B/C/M + D evidentiary classification; bounded negative claims; structural (not technological) comparative synthesis."
+    relationship_to_previous: "Applies the methodological discipline of the two predecessor projects to a new domain. Does not inherit data or claims from them."
+
+# ============================================================
+# Open Questions — Independent research opportunities
+# ============================================================
+# These are independent research opportunities, not commitments
+# to future work by the present author. Each is offered to the
+# research community as a starting point.
+
+open_questions:
+  - id: "OQ-01"
+    question: "Empirical extension: what do practitioners in the LLM and quantum computing industries report about deployment, adoption, and integration?"
+    status: "open — not addressed in v1.0"
+    note: "Would require primary empirical work (interviews, surveys) outside the present manuscript's scope."
+
+  - id: "OQ-02"
+    question: "Longitudinal quantitative analysis: how do deployment indicators (production use, revenue mix, customer base) evolve over time in each layer?"
+    status: "open — not addressed in v1.0"
+    note: "Would require time-series data not available within the evidence cut-off."
+
+  - id: "OQ-03"
+    question: "Do hypotheses H1–H5 hold under empirical test?"
+    status: "open — hypotheses stated in Section 5.3, not tested"
+    note: "Testing these would be a distinct research task."
+
+  - id: "OQ-04"
+    question: "Does the six-axis framework generalise to other emerging technology layers?"
+    status: "open — proposed in Section 7.4"
+    note: "Generalisation would require separate application and validation."
+
+  - id: "OQ-05"
+    question: "What is the documented production status of quantum annealing in operational settings beyond the three cases reviewed?"
+    status: "open — beyond the scope of the present review"
+    note: "Additional cases may exist that are not documented in the sources reviewed."
+
+  - id: "OQ-06"
+    question: "How do the six dimensions of value control (Section 3.1) interact quantitatively in the LLM layer?"
+    status: "open — dimension interactions described qualitatively"
+    note: "Quantitative interaction analysis would require primary data."
+
+  - id: "OQ-07"
+    question: "What is the role of dependency discovery (automatic identification of value-chain relationships) as opposed to declared dependencies?"
+    status: "open — noted in CryptoDiversity's open questions; applies here"
+    note: "Methodological extension of the framework."
+
+  - id: "OQ-08"
+    question: "How do cross-industry comparisons of the type undertaken here generalise when the two layers are at different maturity levels?"
+    status: "open — the LLM–quantum comparison is a specific case"
+    note: "Methodological question for future comparative work."
+
+  - id: "OQ-09"
+    question: "What independent verification exists for the production deployments cited in Section 4.3 (D-Wave annealing cases)?"
+    status: "open — bounded negative claim in Section 4.3"
+    note: "Future independent verification may change the evidentiary status of these cases."
+
+# ============================================================
+# Publication Series — Shared research context
+# ============================================================
+# Documents the shared research context without converting the
+# three projects into a single project or committing to a
+# specific publication schedule.
+
+publication_series:
+  name: "Emerging Technology and Dependency Analysis Research Programme"
+  context: "Three independent projects sharing a methodological commitment to structured measurement, explicit evidentiary discipline, and bounded negative claims. Each has its own research question, scope, and evidence base."
+  projects:
+    - "CryptoDiversity (v0.1.0 → v0.8.0, complete)"
+    - "Resilience Dynamics (v0.2, published)"
+    - "Quantum-AI Convergence (v1.0, manuscript complete)"
+  continuity_statement: >
+    The three projects are related by methodological lineage, not by data
+    inheritance or claim dependency. Each project's findings stand on its
+    own evidence base. No claim in Quantum-AI Convergence depends on a
+    claim from CryptoDiversity or Resilience Dynamics.
+  future_work: >
+    Any future extension of this research programme would require an
+    independent research question, an independent scope, and its own
+    pre-registration where applicable. No specific version, timeline, or
+    release schedule is committed in this metadata file.
+
+# ============================================================
+# Relations — External identifiers and linkages
+# ============================================================
+# Records the relationship between this project and external
+# resources. Each relation type is explicitly specified.
+
+relations:
+  - type: "Is supplemented by"
+    target: "https://github.com/gitdeeper16/QuantumAIConvergence"
+    description: "GitHub repository — manuscript source, figures, metadata"
+    status: "to be populated"
+
+  - type: "Is related to"
+    target: "CryptoDiversity (DOI 10.5281/zenodo.25034664)"
+    description: "Predecessor project — methodological lineage, no data inheritance"
+
+  - type: "Is related to"
+    target: "CryptoDiversity v0.8.0 (DOI 10.5281/zenodo.25122296)"
+    description: "Final version of predecessor project"
+
+  - type: "Is related to"
+    target: "Resilience Dynamics (DOI 10.5281/zenodo.25125811)"
+    description: "Predecessor project — methodological lineage, no data inheritance"
+
+  - type: "Is identical to"
+    target: "Figshare (DOI 10.6084/m9.figshare.35314810)"
+    description: "Mirror deposit on Figshare — published 2026-12-14"
+
+  - type: "Is identical to"
+    target: "OSF Preregistration (not applicable)"
+    description: "This is an analytical/descriptive study, not a preregistered empirical study. No OSF preregistration is planned."
+
+  - type: "Is identical to"
+    target: "PyPI (not applicable)"
+    description: "This is a manuscript, not a software package. No PyPI package is planned."
+
+deposit_platforms:
+  - name: "Zenodo"
+    doi: "10.5281/zenodo.25184826"
+    status: "reserved — registered at publication"
+  - name: "Figshare"
+    doi: null
+    status: "to be assigned at publication (mirror deposit, optional)"
+  - name: "OSF"
+    doi: null
+    status: "not applicable (analytical study, not preregistered)"
+  - name: "PyPI"
+    url: null
+    status: "not applicable (manuscript, not software)"
+  - name: "GitHub"
+    url: "https://github.com/gitdeeper16/QuantumAIConvergence"
+    status: "to be populated"

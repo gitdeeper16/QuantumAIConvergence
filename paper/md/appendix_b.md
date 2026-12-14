@@ -1,0 +1,19 @@
+# Appendix B: Application of the Evidence Labels to Disputed Sources {-}
+
+This appendix records, for the sources most open to dispute, how the labels of Section 2.3 were applied and what was changed in preparing this version. Each entry gives the claim, the evidence located, the label assigned and the reasoning.
+
+**B.1 Pattison Food Group.** *Claim in the industry file:* a production deployment disclosed in the vendor's Form 10-K for fiscal year 2025 (B). *Located:* a vendor customer case story describing an automated driver-scheduling application and roughly 80 per cent less manual effort, where three or four people previously built schedules by hand; a full-year 2025 results announcement that reports annual revenue and does not mention the customer. *Label:* C; the B attribution is carried as recorded, with a dagger, because the filing passage was not re-located. *Reasoning:* a B code would assert that the filing was read; it was not.
+
+**B.2 Ford Otosan.** *Located:* a vendor announcement of 31 March 2025 stating that a hybrid-quantum sequencing application is in production, with scheduling time per 1,000 vehicles reduced from about 30 minutes to under five. *Label:* C, not independently verified. *Reasoning:* the baseline and the share of the improvement attributable to the quantum component are not stated; the solver is hybrid.
+
+**B.3 BASF.** *Located:* a vendor announcement of 5 November 2025 describing a proof of concept for scheduling at a liquid-filling facility, with reported improvements in lateness, set-up time and unloading time, and a reported reduction in computation time against an industrial classical solver. *Label:* C; proof of concept, not production. *Reasoning:* the announcement itself frames the work as a proof of concept; no ongoing operation is described.
+
+**B.4 Market estimate.** *Located:* the consultancy report states that quantum-computing companies generated US$650--750 million in revenue in 2024 and are expected to surpass US$1 billion in 2025. *Label:* M, not independently verified. *Reasoning:* an earlier draft asserted that the estimate included small private companies; the located text does not say so, and the assertion was removed. The 2025 figure is an expectation, not realised revenue.
+
+**B.5 Helium-3 scope.** *Located:* a policy report from the Center for a New American Security that describes helium-3 scarcity, the small number of dilution-refrigerator providers, and the dependence of superconducting and semiconducting-spin platforms; it states that photonic systems avoid helium-3 while still needing substantial cryogenic infrastructure at scale, and it does not address neutral-atom or trapped-ion systems. *Label:* M for the dependency; the neutral-atom statement rests on the physics literature and is coded accordingly. *Reasoning:* the report title in earlier drafts was a paraphrase and was corrected to the published title.
+
+**B.6 "Quantum advantage" discourse.** *Earlier label:* Contradicted. *Current label:* broader than documented deployment; not independently verified (discourse pattern). *Reasoning:* the earlier label rested on the absence of independent demonstration, which is absence of verification, and applied to a formulation not attributed to a named party; Table 12 reserves "Contradicted" for evidence that directly contradicts a specific claim.
+
+**B.7 Annealing results in the literature.** A peer-reviewed report of beyond-classical annealing-based simulation (A) and published classical-simulation responses are recorded as attributable claims and counterclaims on a non-commercial task. No label of D is assigned to either side, and no adjudication is made.
+
+**B.8 Hypothesis location.** An earlier draft permitted hypotheses only in Sections 3, 4 and 7 while stating H1 to H5 in Section 5.3. Table 3 now lists Section 5.3 explicitly as a permitted location.
