@@ -394,3 +394,16 @@ deposit_platforms:
   - name: "GitHub"
     url: "https://github.com/gitdeeper16/QuantumAIConvergence"
     status: "to be populated"
+
+
+# ============================================================
+# GitHub Release
+# ============================================================
+github_release:
+  tag: "v1.0.0"
+  url: "https://github.com/gitdeeper16/QuantumAIConvergence/releases/tag/v1.0.0"
+  commit: "4358e67"
+  date: "2026-12-14"
+  status: "published"
+  label: "Latest"
+  description: "Quantum-AI Convergence v1.0.0 — Full Manuscript"
