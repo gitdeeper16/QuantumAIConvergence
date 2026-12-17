@@ -486,8 +486,8 @@ Website (backup)  https://quantumaiconvergence.netlify.app/
 ## Mobile reports view
 
 <p align="center">
-  <a href="netlify/assets/site-desktop-v1.0.png">
-    <img src="netlify/assets/site-preview-v1.0-opt.png" alt="Quantum-AI Convergence v1.0: mobile view" width="320">
+  <a href="docs/assets/site-desktop-v1.0.png">
+    <img src="docs/assets/site-preview-v1.0-opt.png" alt="Quantum-AI Convergence v1.0: mobile view" width="320">
   </a>
 </p>
 
