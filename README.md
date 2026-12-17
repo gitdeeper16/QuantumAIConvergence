@@ -478,6 +478,11 @@ Manuscript complete. Pending publication.
 
 ---
 
+## Website
+
+Website (primary) https://gitdeeper16.github.io/QuantumAIConvergence/
+Website (backup)  https://quantumaiconvergence.netlify.app/
+
 ## Mobile reports view
 
 <p align="center">
